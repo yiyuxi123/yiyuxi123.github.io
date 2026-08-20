@@ -786,6 +786,27 @@ a:focus-visible {
   border-color: var(--acid);
 }
 
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.social-links .button {
+  min-width: 150px;
+}
+
+.button-social {
+  color: var(--light);
+  border-color: rgba(246, 244, 236, 0.32);
+  background: rgba(246, 244, 236, 0.04);
+}
+
+.button-social:hover {
+  border-color: var(--light);
+  background: rgba(246, 244, 236, 0.1);
+}
+
 .contact-orbit {
   position: relative;
   z-index: 2;
@@ -844,8 +865,14 @@ footer {
   color: var(--light);
 }
 
-footer > a:last-child {
+.footer-links {
   justify-self: end;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-links a {
   color: var(--light);
 }
 
@@ -935,9 +962,12 @@ footer > a:last-child {
   .principles { margin-top: 56px; }
   .contact-section { min-height: 620px; padding-top: 94px; padding-bottom: 94px; }
   .contact-inner h2 { font-size: clamp(44px, 13vw, 62px); }
+  .social-links { max-width: 340px; }
+  .social-links .button { flex: 1 1 140px; }
   .contact-orbit { right: -220px; }
   footer { grid-template-columns: 1fr auto; }
   footer > p { display: none; }
+  .footer-links { gap: 12px; font-size: 8px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
