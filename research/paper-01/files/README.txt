@@ -39,4 +39,3 @@ families and asymptotic theorems are symbolic.
 Integrity
 ---------
 SHA256SUMS.txt records the SHA-256 digest of every distributed file.
-
