@@ -1,0 +1,6 @@
+a58070741afac0c556f78819571ef3c64a50446bc69e37fc9de703f1cb57d022  coursebook-cn-volume-1.pdf
+03a73784691470477e2b4847e630e19bc696d6a471aa200c00ae57ef24a53ac5  coursebook-cn-volume-2.pdf
+affa80321b74fa4b92d84b72cde7633c135afc526b8d27e701fbb41cdf59111d  coursebook-cn-volume-3.pdf
+26d8ad3e51952770373518447d23b9cbcb8ecd8e57aac8e9b2e13b78875a2677  manuscript-strengthened-v1.0.pdf
+0a8d394147a4ace8bdcc2d821421f7ce2081210ae56c4aa4176f73a879924b91  plain-language-guide-cn.pdf
+488a630ec7492857f89283d7e34ccfc1cf56cc1bb9f8c48db8b5f57114f3bbc9  supplement-v0.3-reproducible.zip

@@ -3,16 +3,16 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="CoatRain 的图论预印本专题页。正式内容将在公开发布记录可验证后启用。" />
+    <meta name="description" content="Yufeng Wang 关于 Henning--Yeo 识别顶点覆盖猜想的反例、固定度无界失败与尖锐一阶渐近的图论预印本。" />
     <meta name="theme-color" content="#101311" />
-    <meta property="og:title" content="Graph Theory Preprint — CoatRain" />
-    <meta property="og:description" content="A publication-gated page for a forthcoming graph theory preprint." />
+    <meta property="og:title" content="Counterexamples to the Henning--Yeo Conjecture — Yufeng Wang" />
+    <meta property="og:description" content="Unbounded fixed-degree gaps and sharp first-order asymptotics for identifying vertex covers." />
     <meta property="og:type" content="article" />
     <meta property="og:url" content="https://yiyuxi123.github.io/research/paper-01/" />
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Graph Theory Preprint — CoatRain" />
-    <meta name="twitter:description" content="Public materials will appear after the preprint record is live." />
-    <title>Graph Theory Preprint — CoatRain</title>
+    <meta name="twitter:title" content="Counterexamples to the Henning--Yeo Conjecture — Yufeng Wang" />
+    <meta name="twitter:description" content="Unbounded fixed-degree gaps and sharp first-order asymptotics for identifying vertex covers." />
+    <title>Counterexamples to the Henning--Yeo Conjecture — Yufeng Wang</title>
     <link rel="icon" href="../../assets/avatar.jpg" type="image/jpeg" />
     <link rel="stylesheet" href="../../styles.css" />
     <link rel="stylesheet" href="../research.css" />
@@ -48,11 +48,12 @@
           <div class="paper-labels">
             <span>Paper 01</span><span>Graph theory</span><span>Preprint</span>
           </div>
-          <p class="paper-state"><i aria-hidden="true"></i> Publication pending</p>
-          <h1>Graph Theory<br />Preprint</h1>
+          <p class="paper-state"><i aria-hidden="true"></i> arXiv v1 public · strengthened v2 submitted</p>
+          <h1>Henning–Yeo<br />Counterexamples</h1>
           <p class="paper-hero-intro">
-            这是一个已经搭建完成、但仍受发布闸门保护的论文专题页。
-            正式题目、作者信息、摘要、定理和下载入口将在公开记录可验证后出现。
+            <em>Counterexamples to the Henning--Yeo Conjecture: Unbounded Fixed-Degree
+            Gaps and Sharp First-Order Asymptotics</em>，Yufeng Wang。论文从一个
+            八顶点反例出发，解释旧上界为什么在不规则图上结构性失效。
           </p>
         </div>
         <div class="paper-hero-index reveal reveal-delay" aria-hidden="true">
@@ -61,11 +62,11 @@
       </section>
 
       <section class="release-gate reveal" aria-label="内容发布状态">
-        <div class="release-gate-icon" aria-hidden="true">×</div>
+        <div class="release-gate-icon" aria-hidden="true">✓</div>
         <div>
-          <p>RELEASE GATE ACTIVE</p>
-          <h2>内容仍在封存，页面结构已经就位。</h2>
-          <span>解除条件：公开预印本记录可访问，并完成材料权利与复现检查。</span>
+          <p>PUBLIC RECORD ACTIVE</p>
+          <h2>强化稿已作为 arXiv v2 提交，计划于 2026 年 8 月 24 日公开。</h2>
+          <span>在 arXiv v2 正式出现前，永久记录仍可能显示 12 页 v1；本页提供与本次替换完全一致的 15 页作者版。</span>
         </div>
       </section>
 
@@ -74,63 +75,114 @@
           <p>ON THIS PAGE</p>
           <a href="#overview">01 · 概览</a>
           <a href="#release-package">02 · 发布包</a>
-          <a href="#explain">03 · 解读层</a>
-          <a href="#timeline">04 · 时间线</a>
+          <a href="#reader-materials">03 · 阅读材料</a>
+          <a href="#explain">04 · 证明地图</a>
+          <a href="#timeline">05 · 时间线</a>
         </aside>
 
         <div class="paper-content">
           <section class="paper-section reveal" id="overview">
             <p class="paper-section-number">01 / OVERVIEW</p>
-            <h2>这里最终会先回答三个问题</h2>
+            <h2>一条猜想怎样从“差一点”变成“系统性失败”</h2>
             <div class="question-list">
-              <article><span>Q1</span><h3>研究了什么？</h3><p>用不依赖专业背景的一段话建立问题、对象和动机。</p></article>
-              <article><span>Q2</span><h3>发现了什么？</h3><p>用结果地图组织核心结论，并区分证明、计算与解释。</p></article>
-              <article><span>Q3</span><h3>为什么重要？</h3><p>说明结论改变了什么，以及仍有哪些问题保持开放。</p></article>
+              <article><span>Q1</span><h3>第一块反例</h3><p>二参数直径二图族 H<sub>t,r</sub> 满足精确整数余量 −(t−1)(r−1)，因此每个最大度 Δ≥4 都有连通反例。</p></article>
+              <article><span>Q2</span><h3>错误会累积</h3><p>loaded-tree 转移把坏块连接起来，并证明每个固定最大度 Δ≥4 的加性违反都可以无界增长。</p></article>
+              <article><span>Q3</span><h3>最坏有多坏</h3><p>若 c<sub>Δ</sub> 是单位顶点的最坏归一化缺口，则 lim<sub>Δ→∞</sub> Δc<sub>Δ</sub>=1。</p></article>
             </div>
           </section>
 
           <section class="paper-section reveal" id="release-package">
             <p class="paper-section-number">02 / RELEASE PACKAGE</p>
-            <h2>公开材料控制台</h2>
+            <h2>公开记录与可复现材料</h2>
             <div class="release-grid">
-              <article><span class="asset-state waiting">Waiting</span><small>ARXIV RECORD</small><h3>预印本页面</h3><p>等待公开编号和稳定链接。</p></article>
-              <article><span class="asset-state locked">Locked</span><small>MANUSCRIPT</small><h3>论文 PDF</h3><p>正式公开后提供版本与日期。</p></article>
-              <article><span class="asset-state waiting">Waiting</span><small>CITATION</small><h3>引用信息</h3><p>BibTeX 与纯文本引用将由公开记录生成。</p></article>
-              <article><span class="asset-state review">Review gate</span><small>REPRODUCIBILITY</small><h3>补充材料</h3><p>通过权利、完整性和复现检查后启用。</p></article>
+              <article><span class="asset-state waiting">Public</span><small>ARXIV RECORD</small><h3>预印本页面</h3><p><a href="https://arxiv.org/abs/2608.19455" target="_blank" rel="noreferrer">arXiv:2608.19455 ↗</a><br />初版与后续版本都由同一永久记录连接。</p></article>
+              <article><span class="asset-state waiting">v2 submitted</span><small>MANUSCRIPT</small><h3>强化论文 PDF</h3><p><a href="files/manuscript-strengthened-v1.0.pdf">下载 15 页作者版 ↓</a><br />与 2026 年 8 月 21 日提交的 arXiv v2 替换稿逐字节对应。</p></article>
+              <article><span class="asset-state review">Persistent</span><small>IDENTIFIERS</small><h3>引用与作者</h3><p><a href="https://doi.org/10.48550/arXiv.2608.19455" target="_blank" rel="noreferrer">DOI ↗</a> · <a href="https://orcid.org/0009-0001-5120-2046" target="_blank" rel="noreferrer">ORCID ↗</a></p></article>
+              <article><span class="asset-state review">Verified</span><small>REPRODUCIBILITY</small><h3>辅助材料 v0.3</h3><p><a href="files/supplement-v0.3-reproducible.zip">下载复现 ZIP ↓</a><br />MIT License · 已脱敏 · SHA-256 前缀 488A630EC749。</p></article>
             </div>
+          </section>
+
+          <section class="paper-section reveal" id="reader-materials">
+            <p class="paper-section-number">03 / READER MATERIALS</p>
+            <h2>从八页故事到三册证明课程</h2>
+            <p class="reader-note">
+              下列中文材料用于降低阅读门槛，并非论文正文，也未经同行评审。
+              精确定义、定理、证明与引用以英文强化稿为准。三册教材按黑白双面打印设计，
+              从四则运算和图的基本概念开始，逐步走到固定度无界性与尖锐一阶渐近。
+            </p>
+            <div class="download-grid">
+              <article class="download-card featured-download">
+                <span>8 PAGES · 中文</span>
+                <h3>给道路装摄像头</h3>
+                <p>用城市道路、摄像头、秘密基地和预算账单解释整篇论文，适合第一次接触图论的读者。</p>
+                <a href="files/plain-language-guide-cn.pdf">下载通俗导读 PDF ↓</a>
+              </article>
+              <article class="download-card">
+                <span>89 PAGES · 第一册</span>
+                <h3>零基础与第一个反例</h3>
+                <p>集合、图、距离、覆盖、packing、补集恒等式与二参数坏块。</p>
+                <a href="files/coursebook-cn-volume-1.pdf">下载第一册 PDF ↓</a>
+              </article>
+              <article class="download-card">
+                <span>85 PAGES · 第二册</span>
+                <h3>Loaded trees 与固定度失败</h3>
+                <p>逐步核算端口负载、实际最大度、packing 与每个固定 Δ≥4 的无界误差。</p>
+                <a href="files/coursebook-cn-volume-2.pdf">下载第二册 PDF ↓</a>
+              </article>
+              <article class="download-card">
+                <span>78 PAGES · 第三册</span>
+                <h3>计算、上界与精确极限</h3>
+                <p>最小反例枚举、平方图、Caro–Wei、rook fibres 与 lim Δc<sub>Δ</sub>=1。</p>
+                <a href="files/coursebook-cn-volume-3.pdf">下载第三册 PDF ↓</a>
+              </article>
+            </div>
+            <p class="integrity-links">
+              <a href="files/README.txt">阅读材料说明 ↗</a>
+              <a href="files/SHA256SUMS.txt">SHA-256 清单 ↗</a>
+            </p>
           </section>
 
           <section class="paper-section reveal" id="explain">
-            <p class="paper-section-number">03 / EXPLANATION LAYER</p>
-            <h2>论文之外，还会有一层更容易进入的解释</h2>
+            <p class="paper-section-number">04 / PROOF MAP</p>
+            <h2>证明主线：预算、积木与极值尺度</h2>
             <div class="explain-track">
-              <article><b>01</b><div><h3>一分钟摘要</h3><p>面向第一次接触该问题的读者。</p></div></article>
-              <article><b>02</b><div><h3>概念与图解</h3><p>把定义、构造和证明骨架转化为视觉语言。</p></div></article>
-              <article><b>03</b><div><h3>实验浏览器</h3><p>连接计算证据、参数、验证器和可下载产物。</p></div></article>
-              <article><b>04</b><div><h3>中文长文与视频</h3><p>将专题页与知乎、Bilibili 的解读内容互相连接。</p></div></article>
+              <article><b>01</b><div><h3>补集恒等式</h3><p>τ<sub>D</sub>+ρ=n，把识别顶点覆盖转化成 packing 与度亏损的竞争。</p></div></article>
+              <article><b>02</b><div><h3>直径二坏块</h3><p>直径二把 packing 压到 1，大量低度顶点则累积亏损，产生 H<sub>t,r</sub>。</p></div></article>
+              <article><b>03</b><div><h3>固定度放大</h3><p>Petersen 纤维与 H-block loaded trees 让每一个固定 Δ≥4 都出现无界违反。</p></div></article>
+              <article><b>04</b><div><h3>尖锐一阶尺度</h3><p>平方图上的 Caro–Wei 上界与 rook-graph 纤维下界共同给出 c<sub>Δ</sub>∼1/Δ。</p></div></article>
             </div>
+            <div class="proof-spine" aria-label="主要结论的依赖关系">
+              <p><span>Lemma 2.1</span><b>→</b><span>Proposition 2.2</span><b>→</b><span>Theorem 3.1</span></p>
+              <p><span>Theorem 4.2</span><b>→</b><span>Corollary 4.3 + Proposition 4.5</span><b>→</b><span>Theorem 4.6</span></p>
+              <p><span>Proposition 5.1</span><b>+</b><span>Lemmas 5.2–5.3</span><b>→</b><span>Theorem 5.4</span></p>
+              <p><span>Proposition 6.1</span><b>≠</b><span>主要符号定理的依赖</span></p>
+            </div>
+            <p class="reader-note compact-note">
+              计算只支持八顶点反例的阶数最小性（Proposition 6.1）；全部无限图族、固定度无界性和
+              c<sub>Δ</sub>∼1/Δ 均由论文中的符号证明得到。
+            </p>
           </section>
 
           <section class="paper-section reveal" id="timeline">
-            <p class="paper-section-number">04 / RELEASE TIMELINE</p>
-            <h2>从封存到公开</h2>
+            <p class="paper-section-number">05 / RELEASE TIMELINE</p>
+            <h2>版本与审稿时间线</h2>
             <ol class="release-timeline">
-              <li class="done"><span></span><div><small>READY</small><h3>专题页结构</h3><p>页面、元数据和发布闸门已建立。</p></div></li>
-              <li><span></span><div><small>NEXT</small><h3>预印本公开</h3><p>写入正式题目、摘要、编号和 PDF。</p></div></li>
-              <li><span></span><div><small>THEN</small><h3>证据包上线</h3><p>发布通过检查的代码与补充材料。</p></div></li>
-              <li><span></span><div><small>ONGOING</small><h3>解释与更新</h3><p>持续增加图解、问答、版本记录和后续研究。</p></div></li>
+              <li class="done"><span></span><div><small>19 AUG 2026</small><h3>arXiv v1 公开</h3><p>原始 12 页版本给出 H<sub>t,r</sub>、Δ≥6 的无界链与 c<sub>Δ</sub>=Θ(1/Δ)。</p></div></li>
+              <li class="done"><span></span><div><small>21 AUG 2026</small><h3>arXiv v2 替换稿提交</h3><p>新增全部 Δ≥4 的无界性与精确一阶极限；计划于 24 August 2026 公开。</p></div></li>
+              <li class="done"><span></span><div><small>21 AUG 2026</small><h3>E-JC 强化包送达</h3><p>通过投稿讨论上传强化 PDF、LaTeX 源码和 Supplementary File S1 v0.3，并同步题名与摘要。</p></div></li>
+              <li><span></span><div><small>ONGOING</small><h3>同行评审与后续研究</h3><p>保留所有版本，继续核查固定 Δ 的精确极值及二阶渐近。</p></div></li>
             </ol>
           </section>
         </div>
       </div>
 
       <section class="paper-contact reveal">
-        <p class="eyebrow light"><span></span> Follow the public release</p>
-        <h2>正式公开后，这里会成为论文的长期入口。</h2>
+        <p class="eyebrow light"><span></span> Follow the research record</p>
+        <h2>公开版本、复现证据和后续工作，都从同一个永久入口继续生长。</h2>
         <div class="social-links">
-          <a class="button button-light" href="https://github.com/yiyuxi123" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
-          <a class="button button-social" href="https://space.bilibili.com/436869932" target="_blank" rel="noreferrer">Bilibili <span>↗</span></a>
-          <a class="button button-social" href="https://www.zhihu.com/people/kekeleng-yu-xiao-xiao" target="_blank" rel="noreferrer">知乎 <span>↗</span></a>
+          <a class="button button-light" href="https://arxiv.org/abs/2608.19455" target="_blank" rel="noreferrer">arXiv <span>↗</span></a>
+          <a class="button button-social" href="https://orcid.org/0009-0001-5120-2046" target="_blank" rel="noreferrer">ORCID <span>↗</span></a>
+          <a class="button button-social" href="https://github.com/yiyuxi123" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
         </div>
       </section>
     </main>
@@ -139,7 +191,7 @@
       <a class="brand footer-brand" href="../../">
         <span class="brand-mark">CR</span><span>CoatRain</span>
       </a>
-      <p>Paper 01 · Release pending</p>
+      <p>Paper 01 · arXiv:2608.19455</p>
       <div class="footer-links"><a href="../">Research ↗</a><a href="../../">首页 ↗</a></div>
     </footer>
   </body>
