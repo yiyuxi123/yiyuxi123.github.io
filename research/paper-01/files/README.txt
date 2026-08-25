@@ -4,10 +4,8 @@ Reader materials for arXiv:2608.19455
 Canonical paper
 ---------------
 manuscript-strengthened-v1.0.pdf
-The 15-page strengthened author version submitted as arXiv v2 on
-21 August 2026. The arXiv replacement was scheduled for announcement
-on 24 August 2026. Until that announcement, the public arXiv PDF may
-still display v1.
+The 15-page strengthened author version corresponding to the public
+arXiv v2, whose version record is dated 21 August 2026.
 
 Explanatory materials
 ---------------------
