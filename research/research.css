@@ -122,6 +122,11 @@
   font-size: clamp(40px, 5vw, 66px);
 }
 
+.paper-list {
+  display: grid;
+  gap: 26px;
+}
+
 .paper-card {
   position: relative;
   min-height: 520px;
@@ -171,6 +176,14 @@
 }
 .paper-card .text-link { display: inline-block; }
 .paper-card .text-link b { margin-left: 12px; }
+.paper-card-two {
+  color: var(--light);
+  background: var(--accent);
+}
+.paper-card-two .paper-state i { background: var(--acid); }
+.paper-card-two .paper-card-copy > p:not(.paper-state) { color: rgba(246, 244, 236, 0.74); }
+.paper-card-two .paper-card-mark { color: rgba(246, 244, 236, 0.1); }
+.paper-card-two h3 { font-size: clamp(42px, 5vw, 66px); line-height: 0.96; }
 .paper-card-mark {
   justify-self: end;
   color: rgba(16, 19, 17, 0.08);
@@ -237,6 +250,15 @@
 }
 .paper-hero h1 { font-size: clamp(60px, 8vw, 110px); line-height: 0.9; }
 .paper-hero-intro { max-width: 680px; margin: 34px 0 0; color: var(--muted); font-size: 16px; }
+.paper-title-zh {
+  max-width: 680px;
+  margin: 18px 0 0;
+  color: var(--ink);
+  font-family: Georgia, "Songti SC", "SimSun", serif;
+  font-size: 18px;
+  line-height: 1.55;
+}
+.paper-two-page .paper-hero h1 { font-size: clamp(48px, 6.4vw, 84px); line-height: 0.94; }
 .paper-hero-index {
   position: relative;
   min-height: 360px;
@@ -394,6 +416,66 @@
 .proof-spine b { color: var(--accent); font-size: 15px; }
 .compact-note { margin: 24px 0 0; }
 
+.result-formula {
+  margin: -18px 0 34px;
+  padding: 38px;
+  background: var(--surface);
+  border-left: 6px solid var(--acid);
+}
+
+.result-formula small {
+  color: var(--accent);
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
+
+.result-formula p {
+  margin: 18px 0 4px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(22px, 3.4vw, 38px);
+  line-height: 1.25;
+}
+
+.result-formula b {
+  display: block;
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(28px, 4vw, 46px);
+  font-weight: 500;
+}
+
+.result-track { margin-top: 0; }
+
+.evidence-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.evidence-stat-grid article {
+  min-height: 180px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--surface);
+}
+
+.evidence-stat-grid strong {
+  color: var(--accent);
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 500;
+  line-height: 1;
+}
+
+.evidence-stat-grid span {
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: .04em;
+}
+
 .release-timeline { margin: 0; padding: 0; list-style: none; }
 .release-timeline li { position: relative; padding: 0 0 44px 52px; }
 .release-timeline li::before { content: ""; position: absolute; left: 9px; top: 20px; bottom: 0; width: 1px; background: var(--line); }
@@ -420,7 +502,7 @@
   .paper-hero { grid-template-columns: 1fr; }
   .paper-hero-index { min-height: 300px; }
   .paper-layout { grid-template-columns: 1fr; gap: 50px; }
-  .paper-toc { position: static; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .paper-toc { position: static; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); }
   .paper-toc p { grid-column: 1 / -1; }
   .paper-toc a { font-size: 8px; }
 }
@@ -438,6 +520,7 @@
   .paper-card { min-height: 590px; padding: 38px 28px; grid-template-columns: 1fr; align-content: center; }
   .paper-number { position: absolute; top: 26px; left: 28px; }
   .paper-card h3 { font-size: 50px; }
+  .paper-card-two h3 { font-size: 43px; }
   .paper-card-mark { right: -30px; bottom: -10px; font-size: 180px; }
   .method-grid { grid-template-columns: 1fr; }
   .method-grid article { min-height: 230px; }
@@ -456,5 +539,8 @@
   .release-grid { grid-template-columns: 1fr; }
   .download-grid { grid-template-columns: 1fr; }
   .download-card { min-height: 230px; }
+  .result-formula { padding: 28px 24px; }
+  .evidence-stat-grid { grid-template-columns: 1fr; }
+  .evidence-stat-grid article { min-height: 150px; }
   .paper-contact { margin-bottom: 80px; padding: 48px 26px; }
 }
