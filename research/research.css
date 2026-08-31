@@ -418,31 +418,56 @@
 
 .result-formula {
   margin: -18px 0 34px;
-  padding: 38px;
-  background: var(--surface);
-  border-left: 6px solid var(--acid);
+  padding: 36px 40px 38px;
+  color: var(--light);
+  background: var(--dark);
+  border-top: 5px solid var(--acid);
 }
 
-.result-formula small {
-  color: var(--accent);
+.formula-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.formula-header small {
+  color: var(--acid);
   font-size: 8px;
   font-weight: 800;
   letter-spacing: .16em;
 }
 
-.result-formula p {
-  margin: 18px 0 4px;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(22px, 3.4vw, 38px);
-  line-height: 1.25;
+.formula-header span {
+  padding: 4px 10px;
+  color: rgba(246, 244, 236, .7);
+  border: 1px solid rgba(246, 244, 236, .22);
+  border-radius: 99px;
+  font-size: 9px;
+  letter-spacing: .08em;
 }
 
-.result-formula b {
-  display: block;
-  color: var(--ink);
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(28px, 4vw, 46px);
-  font-weight: 500;
+.formula-main {
+  margin: 28px 0 16px;
+  color: var(--light);
+  font-family: "Cambria Math", "STIX Two Math", Georgia, serif;
+  font-size: clamp(36px, 5.6vw, 62px);
+  line-height: 1.08;
+  letter-spacing: -.025em;
+  white-space: nowrap;
+}
+
+.formula-main i,
+.formula-definition i { font-style: italic; }
+
+.formula-definition {
+  margin: 0;
+  padding-top: 17px;
+  color: rgba(246, 244, 236, .62);
+  border-top: 1px solid rgba(246, 244, 236, .16);
+  font-family: "Cambria Math", "STIX Two Math", Georgia, serif;
+  font-size: clamp(15px, 2vw, 20px);
+  line-height: 1.45;
 }
 
 .result-track { margin-top: 0; }
@@ -539,7 +564,9 @@
   .release-grid { grid-template-columns: 1fr; }
   .download-grid { grid-template-columns: 1fr; }
   .download-card { min-height: 230px; }
-  .result-formula { padding: 28px 24px; }
+  .result-formula { padding: 26px 22px 28px; }
+  .formula-main { font-size: clamp(27px, 8vw, 42px); white-space: normal; }
+  .formula-definition { font-size: 14px; }
   .evidence-stat-grid { grid-template-columns: 1fr; }
   .evidence-stat-grid article { min-height: 150px; }
   .paper-contact { margin-bottom: 80px; padding: 48px 26px; }
