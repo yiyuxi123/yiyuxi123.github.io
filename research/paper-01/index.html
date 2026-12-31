@@ -1,207 +1,74 @@
 <!doctype html>
-<html lang="zh-CN" data-theme="dark">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Yufeng Wang 关于 Henning--Yeo 识别顶点覆盖猜想的反例、固定度无界失败与尖锐一阶渐近的图论预印本。" />
-    <meta name="theme-color" content="#101311" />
-    <meta property="og:title" content="Counterexamples to the Henning--Yeo Conjecture: Unbounded Fixed-Degree Gaps and Sharp First-Order Asymptotics — Yufeng Wang" />
-    <meta property="og:description" content="Unbounded fixed-degree gaps and sharp first-order asymptotics for identifying vertex covers." />
-    <meta property="og:type" content="article" />
-    <meta property="og:url" content="https://yiyuxi123.github.io/research/paper-01/" />
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Counterexamples to the Henning--Yeo Conjecture: Unbounded Fixed-Degree Gaps and Sharp First-Order Asymptotics — Yufeng Wang" />
-    <meta name="twitter:description" content="Unbounded fixed-degree gaps and sharp first-order asymptotics for identifying vertex covers." />
-    <title>Counterexamples to the Henning--Yeo Conjecture: Unbounded Fixed-Degree Gaps and Sharp First-Order Asymptotics — Yufeng Wang</title>
-    <link rel="canonical" href="https://yiyuxi123.github.io/research/paper-01/" />
-    <meta name="citation_title" content="Counterexamples to the Henning--Yeo Conjecture: Unbounded Fixed-Degree Gaps and Sharp First-Order Asymptotics" />
-    <meta name="citation_author" content="Wang, Yufeng" />
-    <meta name="citation_publication_date" content="2026/08/19" />
-    <meta name="citation_online_date" content="2026/08/21" />
-    <meta name="citation_arxiv_id" content="2608.19455" />
-    <meta name="citation_doi" content="10.48550/arXiv.2608.19455" />
-    <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2608.19455" />
-    <link rel="icon" href="../../assets/avatar.jpg" type="image/jpeg" />
-    <link rel="stylesheet" href="../../styles.css" />
-    <link rel="stylesheet" href="../research.css" />
-    <script src="../../script.js" defer></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main">跳到主要内容</a>
-    <div class="ambient ambient-one" aria-hidden="true"></div>
-
-    <header class="site-header">
-      <a class="brand" href="../../" aria-label="返回 CoatRain 首页">
-        <span class="brand-mark">CR</span>
-        <span>CoatRain</span>
-      </a>
-      <nav class="nav" aria-label="主导航">
-        <a href="../../#work">作品</a>
-        <a href="../" aria-current="page">研究</a>
-        <a href="../../#about">关于</a>
-        <a href="../../#contact">联系</a>
-      </nav>
-      <button class="theme-toggle" type="button" aria-label="切换明暗主题">
-        <span class="theme-icon" aria-hidden="true">◐</span>
-      </button>
-    </header>
-
-    <main id="main" class="research-page paper-page">
-      <nav class="breadcrumb reveal" aria-label="面包屑导航">
-        <a href="../../">Home</a><span>/</span><a href="../">Research</a><span>/</span><b>Paper 01</b>
-      </nav>
-
-      <section class="paper-hero">
-        <div class="paper-hero-copy reveal">
-          <div class="paper-labels">
-            <span>Paper 01</span><span>Graph theory</span><span>Preprint</span>
-          </div>
-          <p class="paper-state"><i aria-hidden="true"></i> arXiv v1 public · strengthened v2 public</p>
-          <h1>Henning–Yeo<br />Counterexamples</h1>
-          <p class="paper-hero-intro">
-            <em>Counterexamples to the Henning--Yeo Conjecture: Unbounded Fixed-Degree
-            Gaps and Sharp First-Order Asymptotics</em>，Yufeng Wang。论文从一个
-            八顶点反例出发，解释旧上界为什么在不规则图上结构性失效。
-          </p>
-        </div>
-        <div class="paper-hero-index reveal reveal-delay" aria-hidden="true">
-          <span>01</span><i>RESEARCH / 2026</i>
-        </div>
-      </section>
-
-      <section class="release-gate reveal" aria-label="内容发布状态">
-        <div class="release-gate-icon" aria-hidden="true">✓</div>
-        <div>
-          <p>PUBLIC RECORD ACTIVE</p>
-          <h2>强化稿已作为 arXiv v2 公开。</h2>
-          <span>arXiv v2 的版本记录日期为 2026 年 8 月 21 日，现已公开；本页同时提供对应的 15 页作者版与复现材料。</span>
-        </div>
-      </section>
-
-      <div class="paper-layout">
-        <aside class="paper-toc reveal" aria-label="页面目录">
-          <p>ON THIS PAGE</p>
-          <a href="#overview">01 · 概览</a>
-          <a href="#release-package">02 · 发布包</a>
-          <a href="#reader-materials">03 · 阅读材料</a>
-          <a href="#explain">04 · 证明地图</a>
-          <a href="#timeline">05 · 时间线</a>
-        </aside>
-
-        <div class="paper-content">
-          <section class="paper-section reveal" id="overview">
-            <p class="paper-section-number">01 / OVERVIEW</p>
-            <h2>一条猜想怎样从“差一点”变成“系统性失败”</h2>
-            <div class="question-list">
-              <article><span>Q1</span><h3>第一块反例</h3><p>二参数直径二图族 H<sub>t,r</sub> 满足精确整数余量 −(t−1)(r−1)，因此每个最大度 Δ≥4 都有连通反例。</p></article>
-              <article><span>Q2</span><h3>错误会累积</h3><p>loaded-tree 转移把坏块连接起来，并证明每个固定最大度 Δ≥4 的加性违反都可以无界增长。</p></article>
-              <article><span>Q3</span><h3>最坏有多坏</h3><p>若 c<sub>Δ</sub> 是单位顶点的最坏归一化缺口，则 lim<sub>Δ→∞</sub> Δc<sub>Δ</sub>=1。</p></article>
-            </div>
-          </section>
-
-          <section class="paper-section reveal" id="release-package">
-            <p class="paper-section-number">02 / RELEASE PACKAGE</p>
-            <h2>公开记录与可复现材料</h2>
-            <div class="release-grid">
-              <article><span class="asset-state waiting">Public</span><small>ARXIV RECORD</small><h3>预印本页面</h3><p><a href="https://arxiv.org/abs/2608.19455" target="_blank" rel="noreferrer">arXiv:2608.19455 ↗</a> · <a href="https://arxiv.org/pdf/2608.19455v2" target="_blank" rel="noreferrer">PDF ↗</a> · <a href="https://arxiv.org/html/2608.19455v2" target="_blank" rel="noreferrer">HTML ↗</a><br />初版与后续版本都由同一永久记录连接。</p></article>
-              <article><span class="asset-state waiting">v2 public</span><small>MANUSCRIPT</small><h3>强化论文 PDF</h3><p><a href="files/manuscript-strengthened-v1.0.pdf">下载 15 页作者版 ↓</a><br />与版本日期为 2026 年 8 月 21 日的公开 arXiv v2 对应。</p></article>
-              <article><span class="asset-state review">Persistent</span><small>IDENTIFIERS</small><h3>引用与作者</h3><p><a href="https://doi.org/10.48550/arXiv.2608.19455" target="_blank" rel="noreferrer">DOI ↗</a> · <a href="https://orcid.org/0009-0001-5120-2046" target="_blank" rel="noreferrer">ORCID ↗</a> · <a href="https://scholar.google.com/citations?user=SY38ZBUAAAAJ&amp;hl=zh-CN" target="_blank" rel="noreferrer">Google Scholar ↗</a></p></article>
-              <article><span class="asset-state review">Verified</span><small>REPRODUCIBILITY</small><h3>辅助材料 v0.3</h3><p><a href="files/supplement-v0.3-reproducible.zip">下载复现 ZIP ↓</a><br />MIT License · 已脱敏 · SHA-256 前缀 488A630EC749。</p></article>
-            </div>
-          </section>
-
-          <section class="paper-section reveal" id="reader-materials">
-            <p class="paper-section-number">03 / READER MATERIALS</p>
-            <h2>从八页故事到三册证明课程</h2>
-            <p class="reader-note">
-              下列中文材料用于降低阅读门槛，并非论文正文，也未经同行评审。
-              精确定义、定理、证明与引用以英文强化稿为准。三册教材按黑白双面打印设计，
-              从四则运算和图的基本概念开始，逐步走到固定度无界性与尖锐一阶渐近。
-            </p>
-            <div class="download-grid">
-              <article class="download-card featured-download">
-                <span>8 PAGES · 中文</span>
-                <h3>给道路装摄像头</h3>
-                <p>用城市道路、摄像头、秘密基地和预算账单解释整篇论文，适合第一次接触图论的读者。</p>
-                <a href="files/plain-language-guide-cn.pdf">下载通俗导读 PDF ↓</a>
-              </article>
-              <article class="download-card">
-                <span>89 PAGES · 第一册</span>
-                <h3>零基础与第一个反例</h3>
-                <p>集合、图、距离、覆盖、packing、补集恒等式与二参数坏块。</p>
-                <a href="files/coursebook-cn-volume-1.pdf">下载第一册 PDF ↓</a>
-              </article>
-              <article class="download-card">
-                <span>85 PAGES · 第二册</span>
-                <h3>Loaded trees 与固定度失败</h3>
-                <p>逐步核算端口负载、实际最大度、packing 与每个固定 Δ≥4 的无界误差。</p>
-                <a href="files/coursebook-cn-volume-2.pdf">下载第二册 PDF ↓</a>
-              </article>
-              <article class="download-card">
-                <span>78 PAGES · 第三册</span>
-                <h3>计算、上界与精确极限</h3>
-                <p>最小反例枚举、平方图、Caro–Wei、rook fibres 与 lim Δc<sub>Δ</sub>=1。</p>
-                <a href="files/coursebook-cn-volume-3.pdf">下载第三册 PDF ↓</a>
-              </article>
-            </div>
-            <p class="integrity-links">
-              <a href="files/README.txt">阅读材料说明 ↗</a>
-              <a href="files/SHA256SUMS.txt">SHA-256 清单 ↗</a>
-            </p>
-          </section>
-
-          <section class="paper-section reveal" id="explain">
-            <p class="paper-section-number">04 / PROOF MAP</p>
-            <h2>证明主线：预算、积木与极值尺度</h2>
-            <div class="explain-track">
-              <article><b>01</b><div><h3>补集恒等式</h3><p>τ<sub>D</sub>+ρ=n，把识别顶点覆盖转化成 packing 与度亏损的竞争。</p></div></article>
-              <article><b>02</b><div><h3>直径二坏块</h3><p>直径二把 packing 压到 1，大量低度顶点则累积亏损，产生 H<sub>t,r</sub>。</p></div></article>
-              <article><b>03</b><div><h3>固定度放大</h3><p>Petersen 纤维与 H-block loaded trees 让每一个固定 Δ≥4 都出现无界违反。</p></div></article>
-              <article><b>04</b><div><h3>尖锐一阶尺度</h3><p>平方图上的 Caro–Wei 上界与 rook-graph 纤维下界共同给出 c<sub>Δ</sub>∼1/Δ。</p></div></article>
-            </div>
-            <div class="proof-spine" aria-label="主要结论的依赖关系">
-              <p><span>Lemma 2.1</span><b>→</b><span>Proposition 2.2</span><b>→</b><span>Theorem 3.1</span></p>
-              <p><span>Theorem 4.2</span><b>→</b><span>Corollary 4.3 + Proposition 4.5</span><b>→</b><span>Theorem 4.6</span></p>
-              <p><span>Proposition 5.1</span><b>+</b><span>Lemmas 5.2–5.3</span><b>→</b><span>Theorem 5.4</span></p>
-              <p><span>Proposition 6.1</span><b>≠</b><span>主要符号定理的依赖</span></p>
-            </div>
-            <p class="reader-note compact-note">
-              计算只支持八顶点反例的阶数最小性（Proposition 6.1）；全部无限图族、固定度无界性和
-              c<sub>Δ</sub>∼1/Δ 均由论文中的符号证明得到。
-            </p>
-          </section>
-
-          <section class="paper-section reveal" id="timeline">
-            <p class="paper-section-number">05 / RELEASE TIMELINE</p>
-            <h2>版本与审稿时间线</h2>
-            <ol class="release-timeline">
-              <li class="done"><span></span><div><small>19 AUG 2026</small><h3>arXiv v1 公开</h3><p>原始 12 页版本给出 H<sub>t,r</sub>、Δ≥6 的无界链与 c<sub>Δ</sub>=Θ(1/Δ)。</p></div></li>
-              <li class="done"><span></span><div><small>21 AUG 2026</small><h3>arXiv v2 版本记录</h3><p>新增全部 Δ≥4 的无界性与精确一阶极限；同一永久记录现已公开显示 v2。</p></div></li>
-              <li><span></span><div><small>PREPARED</small><h3>E-JC 更换请求材料</h3><p>强化 PDF、LaTeX 源码和 Supplementary File S1 v0.3 已准备；是否替换及操作程序仍以编辑许可和投稿记录为准。</p></div></li>
-              <li><span></span><div><small>ONGOING</small><h3>同行评审与后续研究</h3><p>保留所有版本，继续核查固定 Δ 的精确极值及二阶渐近。</p></div></li>
-            </ol>
-          </section>
-        </div>
-      </div>
-
-      <section class="paper-contact reveal">
-        <p class="eyebrow light"><span></span> Follow the research record</p>
-        <h2>公开版本、复现证据和后续工作，都从同一个永久入口继续生长。</h2>
-        <div class="social-links">
-          <a class="button button-light" href="https://arxiv.org/abs/2608.19455" target="_blank" rel="noreferrer">arXiv <span>↗</span></a>
-          <a class="button button-social" href="https://scholar.google.com/citations?user=SY38ZBUAAAAJ&amp;hl=zh-CN" target="_blank" rel="noreferrer">Google Scholar <span>↗</span></a>
-          <a class="button button-social" href="https://orcid.org/0009-0001-5120-2046" target="_blank" rel="noreferrer">ORCID <span>↗</span></a>
-          <a class="button button-social" href="https://github.com/yiyuxi123" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <a class="brand footer-brand" href="../../">
-        <span class="brand-mark">CR</span><span>CoatRain</span>
-      </a>
-      <p>Paper 01 · arXiv:2608.19455</p>
-      <div class="footer-links"><a href="../">Research ↗</a><a href="../../">首页 ↗</a></div>
-    </footer>
-  </body>
-</html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Extremal gaps for identifying vertex covers and weighted Turán stability · Yufeng Wang</title>
+<meta name="description" content="8 个顶点的反例比原猜想的上界多出 1/17。新版还研究了图变大时，最接近极值的图有什么共同结构。">
+<meta name="author" content="Yufeng Wang">
+<meta name="theme-color" content="#fbf9ef">
+<link rel="canonical" href="https://yiyuxi123.github.io/research/paper-01/">
+<link rel="icon" href="../mark.svg" type="image/svg+xml">
+<link rel="me" href="https://orcid.org/0009-0001-5120-2046"><link rel="me" href="https://scholar.google.com/citations?user=SY38ZBUAAAAJ&amp;hl=zh-CN">
+<meta property="og:title" content="Extremal gaps for identifying vertex covers and weighted Turán stability · Yufeng Wang"><meta property="og:url" content="https://yiyuxi123.github.io/research/paper-01/">
+<meta property="og:type" content="article">
+<meta property="og:description" content="8 个顶点的反例比原猜想的上界多出 1/17。新版还研究了图变大时，最接近极值的图有什么共同结构。">
+<meta property="og:image" content="https://yiyuxi123.github.io/research/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="citation_title" content="Extremal gaps for identifying vertex covers and weighted Turán stability">
+<meta name="citation_author" content="Wang, Yufeng">
+<meta name="citation_publication_date" content="2026/08/19">
+<meta name="citation_online_date" content="2026/12/30">
+<meta name="citation_arxiv_id" content="2608.19455">
+<meta name="citation_pdf_url" content="https://arxiv.org/pdf/2608.19455">
+<meta name="citation_language" content="en">
+<meta name="citation_doi" content="10.48550/arXiv.2608.19455">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2608.19455">
+<script type="application/ld+json">{"@type": "ScholarlyArticle", "headline": "Extremal gaps for identifying vertex covers and weighted Turán stability", "author": {"@type": "Person", "name": "Yufeng Wang", "alternateName": "汪雨锋", "url": "https://yiyuxi123.github.io/", "sameAs": ["https://orcid.org/0009-0001-5120-2046", "https://scholar.google.com/citations?user=SY38ZBUAAAAJ&hl=zh-CN", "https://github.com/yiyuxi123"]}, "url": "https://yiyuxi123.github.io/research/paper-01/", "sameAs": "https://arxiv.org/abs/2608.19455", "datePublished": "2026-08-19", "dateModified": "2026-12-30", "version": "4", "identifier": "https://doi.org/10.48550/arXiv.2608.19455", "inLanguage": "en", "abstract": "On an eight-vertex graph, seven cameras are necessary to distinguish all eleven edges by their active endpoints. The paper determines the minimum order of counterexamples at each maximum degree and studies the gap and the structure of near maximizers.", "creativeWorkStatus": "Preprint", "@context": "https://schema.org"}</script>
+<link rel="stylesheet" href="../research.css"><script defer src="../animals.js"></script><script defer src="../lab.js"></script>
+</head><body>
+<a href="#main" class="skip">跳到正文</a>
+<header><div class="wrap bar">
+<a class="brand" href="../"><img src="../mark.svg" width="43" height="43" alt=""><span>汪雨锋 <small lang="en">Yufeng Wang</small></span></a>
+<nav aria-label="研究导航"><a href="../#lab">玩实验</a><a href="../#papers">读论文</a><a href="#about">关于我</a></nav>
+<a class="home" href="../../">个人主页 ↗</a><button id="theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+</div></header><main class="wrap detail" id="main">
+<div class="crumb"><a href="../#papers" class="">← 全部论文</a>　 /　 PAPER 01　 /　 <b>arXiv:2608.19455v4</b></div>
+<div id="overview"><h1>识别顶点覆盖的极值缺口与加权 Turán 稳定性</h1><p class="original" lang="en">Extremal gaps for identifying vertex covers and weighted Turán stability</p>
+<p class="credits">Yufeng Wang　·　预印本　·　31 页　·　2026-12-30　·　v4</p>
+<div class="links"><a href="https://arxiv.org/abs/2608.19455" class="">arXiv ↗</a><a href="https://arxiv.org/pdf/2608.19455v4" class="">PDF ↗</a><a href="https://arxiv.org/html/2608.19455v4" class="">HTML ↗</a><a href="#citation" class="">引用</a><a href="#main-results" class="">主要结果 ↓</a></div></div>
+<section id="lab"><article id="lab-1" data-lab="0" class="experiment">
+<div class="story"><div class="label">实验 01　/　识别顶点覆盖</div>
+<h2>关掉两台相机，<br>还分得清<em>每条路</em>吗？</h2><p class="intro">小车只走一条路。路两头的相机开着，就会报出自己的号码。只看报来的号码，你能猜出小车走的是哪条路吗？</p>
+<p class="task"><span aria-hidden="true">☞</span>点两个路口关掉相机，看看哪条路出了问题。</p>
+<div class="controls"><button class="run" data-demo><span aria-hidden="true">▶</span> 演示一次</button><button data-reset>↺　重新来</button></div></div>
+<div class="board"><div class="drawing"></div>
+<div class="report" role="status" aria-live="polite" aria-atomic="true"><b>8 个路口，最少 7 台相机</b><span>一共有 28 种关掉两台的办法。11 种会关掉相邻的两台，它们中间那条路就没人拍。剩下的 17 种呢？关掉的两个路口一定有一个共同的邻居。通往这个邻居的两条路，都会只报出邻居的号码。</span></div></div>
+<div class="unfold"><a href="#explain" class="">揭开谜底 ↓</a>
+<a href="#main-results" class="toPaper">看数学结论 ↓</a></div>
+</article></section>
+<div class="reading">
+<section id="explain"><p class="label">图里的发现</p><h2>8 个路口，最少 7 台相机</h2><p>一共有 28 种关掉两台的办法。11 种会关掉相邻的两台，它们中间那条路就没人拍。剩下的 17 种呢？关掉的两个路口一定有一个共同的邻居。通往这个邻居的两条路，都会只报出邻居的号码。</p><p>只关一台就没问题。每条路要么报出两个端点，要么报出它与关机路口相连的那个端点，都能认出来。旧猜想算出的上限比 7 还小一点，偏偏这张图就要 7 台。这一个例子足以推翻原来的猜想。</p>
+</section>
+<section id="main-results"><p class="label">论文里的数学　/　MAIN RESULTS</p><h2>识别顶点覆盖</h2>
+<p lang="en">On an eight-vertex graph, seven cameras are necessary to distinguish all eleven edges by their active endpoints. The paper determines the minimum order of counterexamples at each maximum degree and studies the gap and the structure of near maximizers.</p><div class="formula">τᴰ = 7　>　118/17</div><p>识别顶点覆盖要求每条边与所选顶点集的交集非空，并且这些交集两两不同。补集中的点两两相距至少 3，所以 τᴰ = n − ρ，其中 ρ 是最大填充数。图 H₂,₂ 的直径是 2，故 ρ = 1。代入 n = 8、m = 11、最大度 Δ = 4，得到 Henning–Yeo 猜想的上界 118/17。</p><p id="proof-map">对每个 Δ ≥ 4，最小反例有 Δ + 4 个顶点。连通图每个顶点的最大缺口具有二阶展开 1/Δ − 2√2/Δ³ᐟ² + O(Δ⁻⁷⁹ᐟ⁴⁰)。在 n ∼ xΔ³ᐟ² 的尺度上，论文刻画了近极值图的分组结构，并研究了使无团图成为多部图所需删除的顶点权重。</p></section>
+<section id="timeline"><h2>版本与进展</h2><p>v4 更改题名，加强了固定贪心划分的删除界。由邻接表恢复近极值图分组的算法用时 O(n²/r)，其中 r 为填充数。</p><p>8 月 19 日初稿给出反例。8 月 21 日的 v2 推进到每个固定最大度 Δ ≥ 4。12 月 23 日的 v3 加入加权稳定性与辅助程序。12 月 30 日的 v4 使用了现在的题名。</p>
+<p>首次提交 2026-08-19　·　当前版本 2608.19455v4</p><div id="release-package" class="links"><a href="https://arxiv.org/abs/2608.19455" class="">版本记录 ↗</a><a href="https://arxiv.org/src/2608.19455v4" class="">TeX 源码 ↗</a><a href="https://doi.org/10.48550/arXiv.2608.19455" class="">DOI ↗</a></div></section>
+<section id="reader-materials"><h2>核验程序与中文读物</h2>
+<p>v4 随稿附有八个 Python 程序。先看说明文件，按需要核对有限枚举、构造或数值计算。</p>
+<div class="links"><a href="https://arxiv.org/src/2608.19455v4/anc">v4 附件目录 ↗</a><a href="https://arxiv.org/src/2608.19455v4/anc/README.md">程序说明 ↗</a></div>
+<h3>早期版本资料</h3><p>下列读物和程序配合 8 月的 v2 使用。引用新结果请以 v4 英文稿为准。</p><div class="files"><a href="files/plain-language-guide-cn.pdf" class="">中文入门导读 ↓</a><a href="files/coursebook-cn-volume-1.pdf" class="">第一册 · 基础与反例 ↓</a><a href="files/coursebook-cn-volume-2.pdf" class="">第二册 · 固定最大度 ↓</a><a href="files/coursebook-cn-volume-3.pdf" class="">第三册 · 最小性与渐近 ↓</a><a href="files/manuscript-strengthened-v1.0.pdf" class="">v2 作者稿 ↓</a><a href="files/supplement-v0.3-reproducible.zip" class="">旧版核验包 ZIP ↓</a><a href="files/README.txt" class="">文件说明 ↓</a><a href="files/SHA256SUMS.txt" class="">SHA-256 校验值 ↓</a></div></section><section id="citation"><h2>引用这篇预印本</h2>
+<p lang="en">Wang, Y. (2026). <i>Extremal gaps for identifying vertex covers and weighted Turán stability</i>. arXiv:2608.19455v4 [math.CO].</p><div class="links"><button data-copy>复制 BibTeX</button><a href="citation.bib" class="">下载 .bib ↓</a><span role="status" id="copied"></span></div>
+<pre>@misc{Wang260819455,
+  author        = {Wang, Yufeng},
+  title         = {{Extremal gaps for identifying vertex covers and weighted Turán stability}},
+  year          = {2026},
+  eprint        = {2608.19455},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.CO},
+  doi           = {10.48550/arXiv.2608.19455},
+  url           = {https://arxiv.org/abs/2608.19455}
+}</pre></section>
+<div class="next"><a href="../#papers" class="">← 全部论文</a><a href="../paper-02/" class="">接着玩 · 山村点灯 →</a></div></div></main><footer id="about"><div class="wrap"><div><small>关于我　/　ABOUT</small><h2>汪雨锋 <span lang="en">Yufeng Wang</span></h2>
+<p>我在佛山教数学，也独立研究图论。把路口画成点，把道路画成线，就能在一张纸上研究整个城市。我关心的是，哪些规律经得起所有画法，哪些会被一张小图推翻。</p>
+<p lang="en">Independent researcher and mathematics educator in Foshan, China. I study extremal and spectral graph theory, with an interest in stability and reproducible computation.</p></div>
+<div class="profiles"><a href="https://scholar.google.com/citations?user=SY38ZBUAAAAJ&amp;hl=zh-CN" class="">Google Scholar ↗</a><a href="https://orcid.org/0009-0001-5120-2046" class="">ORCID ↗</a><a href="https://github.com/yiyuxi123" class="">GitHub ↗</a><a href="mailto:yufeng.wang.research@gmail.com" class="">yufeng.wang.research@gmail.com</a></div></div></footer>
+</body></html>
