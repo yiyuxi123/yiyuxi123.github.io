@@ -1,134 +1,87 @@
 <!doctype html>
-<html lang="zh-CN" data-theme="dark">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Yufeng Wang（汪雨锋）的研究主页：图论论文、研究笔记与可复现证据。" />
-    <meta name="theme-color" content="#101311" />
-    <meta property="og:title" content="Research Notebook — Yufeng Wang" />
-    <meta property="og:description" content="论文、研究笔记与可复现证据。" />
-    <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://yiyuxi123.github.io/research/" />
-    <meta property="og:image" content="https://yiyuxi123.github.io/assets/og.png" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Research Notebook — Yufeng Wang" />
-    <meta name="twitter:description" content="Papers, research notes, and reproducible evidence." />
-    <meta name="twitter:image" content="https://yiyuxi123.github.io/assets/og.png" />
-    <title>Research Notebook — Yufeng Wang</title>
-    <link rel="canonical" href="https://yiyuxi123.github.io/research/" />
-    <link rel="icon" href="../assets/avatar.jpg" type="image/jpeg" />
-    <link rel="stylesheet" href="../styles.css" />
-    <link rel="stylesheet" href="research.css" />
-    <script src="../script.js" defer></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main">跳到主要内容</a>
-    <div class="ambient ambient-one" aria-hidden="true"></div>
-    <div class="ambient ambient-two" aria-hidden="true"></div>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>汪雨锋 Yufeng Wang · 图论实验室</title>
+<meta name="description" content="四篇图论预印本，四个可以动手试的小实验。关相机、点亮村庄、找搭档，看看数学家怎样研究点和线。">
+<meta name="author" content="Yufeng Wang">
+<meta name="theme-color" content="#fbf9ef">
+<link rel="canonical" href="https://yiyuxi123.github.io/research/">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="me" href="https://orcid.org/0009-0001-5120-2046"><link rel="me" href="https://scholar.google.com/citations?user=SY38ZBUAAAAJ&amp;hl=zh-CN">
+<meta property="og:title" content="汪雨锋 Yufeng Wang · 图论实验室"><meta property="og:url" content="https://yiyuxi123.github.io/research/">
+<meta property="og:type" content="website">
+<meta property="og:description" content="四篇图论预印本，四个可以动手试的小实验。关相机、点亮村庄、找搭档，看看数学家怎样研究点和线。">
+<meta property="og:image" content="https://yiyuxi123.github.io/research/cover.png">
+<meta name="twitter:card" content="summary_large_image">
 
-    <header class="site-header">
-      <a class="brand" href="../" aria-label="返回 CoatRain 首页">
-        <span class="brand-mark">CR</span>
-        <span>CoatRain</span>
-      </a>
-      <nav class="nav" aria-label="主导航">
-        <a href="../#work">作品</a>
-        <a href="./" aria-current="page">研究</a>
-        <a href="../#about">关于</a>
-        <a href="../#contact">联系</a>
-      </nav>
-      <button class="theme-toggle" type="button" aria-label="切换明暗主题">
-        <span class="theme-icon" aria-hidden="true">◐</span>
-      </button>
-    </header>
-
-    <main id="main" class="research-page">
-      <section class="research-hero">
-        <div class="research-hero-copy reveal">
-          <p class="eyebrow"><span></span> Research notebook · 研究手册</p>
-          <h1>把结论放在最后，<br />先让<span>路径</span>被看见。</h1>
-          <p>
-            这里连接论文、解释、证据和复现实验。两篇图论预印本已经建立公开记录：
-            一篇研究识别顶点覆盖猜想的系统性反例，另一篇研究树上支配数与小拉普拉斯特征值的精确阶数律与有限缺陷结构。
-          </p>
-        </div>
-        <div class="research-hero-orbit reveal reveal-delay" aria-hidden="true">
-          <i></i><i></i><b>R</b>
-        </div>
-      </section>
-
-      <section class="release-strip reveal" aria-label="发布状态">
-        <p><span>Current state</span><strong>2 public preprints</strong></p>
-        <p><span>Public records</span><strong>2608.19455 · 2608.27602</strong></p>
-        <p><span>Evidence</span><strong>Reader files · Zenodo supplement</strong></p>
-      </section>
-
-      <section class="research-section">
-        <div class="research-section-heading reveal">
-          <p class="eyebrow"><span></span> Papers / 论文</p>
-          <h2>已经进入公开文献的研究</h2>
-        </div>
-
-        <div class="paper-list">
-          <a class="paper-card paper-card-one reveal" href="paper-01/">
-            <span class="paper-number">PAPER 01</span>
-            <div class="paper-card-copy">
-              <p class="paper-state"><i aria-hidden="true"></i> Public v1 · strengthened v2 public</p>
-              <h3>Henning–Yeo<br />Counterexamples</h3>
-              <p>连通反例、每个固定最大度下的无界违反，以及归一化极值缺口的尖锐一阶渐近。</p>
-              <span class="text-link">查看论文专题页 <b>↗</b></span>
-            </div>
-            <div class="paper-card-mark" aria-hidden="true">01</div>
-          </a>
-
-          <a class="paper-card paper-card-two reveal" href="paper-02/">
-            <span class="paper-number">PAPER 02</span>
-            <div class="paper-card-copy">
-              <p class="paper-state"><i aria-hidden="true"></i> arXiv:2608.27602 · v1 public</p>
-              <h3>Order Laws &amp;<br />Finite-Defect Stability</h3>
-              <p>精确阶数定律、次立方树的等号结构、固定缺陷有限核，以及一直到 Φ=42 的显式相变图谱。</p>
-              <span class="text-link">查看论文专题页 <b>↗</b></span>
-            </div>
-            <div class="paper-card-mark" aria-hidden="true">02</div>
-          </a>
-        </div>
-      </section>
-
-      <section class="research-section research-method">
-        <div class="research-section-heading reveal">
-          <p class="eyebrow"><span></span> Publishing principles</p>
-          <h2>公开不是上传文件，而是建立可信入口</h2>
-        </div>
-        <div class="method-grid">
-          <article class="reveal">
-            <span>01</span>
-            <h3>论文记录</h3>
-            <p>以可验证的 arXiv 页面、版本号和日期作为公开锚点。</p>
-          </article>
-          <article class="reveal reveal-delay">
-            <span>02</span>
-            <h3>证据材料</h3>
-            <p>只发布已完成权利检查、完整性检查和复现验证的材料。</p>
-          </article>
-          <article class="reveal">
-            <span>03</span>
-            <h3>持续更新</h3>
-            <p>保留修订时间线，让解释、代码和后续结果可以长期生长。</p>
-          </article>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <a class="brand footer-brand" href="../">
-        <span class="brand-mark">CR</span>
-        <span>CoatRain</span>
-      </a>
-      <p>Research notebook · <span id="year">2026</span></p>
-      <div class="footer-links">
-        <a href="../">首页 ↗</a>
-        <a href="https://github.com/yiyuxi123" target="_blank" rel="noreferrer">GitHub ↗</a>
-      </div>
-    </footer>
-  </body>
-</html>
+<script type="application/ld+json">{"@type": "ProfilePage", "mainEntity": {"@type": "Person", "name": "Yufeng Wang", "alternateName": "汪雨锋", "url": "https://yiyuxi123.github.io/", "sameAs": ["https://orcid.org/0009-0001-5120-2046", "https://scholar.google.com/citations?user=SY38ZBUAAAAJ&hl=zh-CN", "https://github.com/yiyuxi123"]}, "hasPart": [{"@type": "ScholarlyArticle", "headline": "Extremal gaps for identifying vertex covers and weighted Turán stability", "author": {"@type": "Person", "name": "Yufeng Wang", "alternateName": "汪雨锋", "url": "https://yiyuxi123.github.io/", "sameAs": ["https://orcid.org/0009-0001-5120-2046", "https://scholar.google.com/citations?user=SY38ZBUAAAAJ&hl=zh-CN", "https://github.com/yiyuxi123"]}, "url": "https://yiyuxi123.github.io/research/paper-01/", "sameAs": "https://arxiv.org/abs/2608.19455", "datePublished": "2026-08-19", "dateModified": "2026-12-30", "version": "4", "identifier": "https://doi.org/10.48550/arXiv.2608.19455", "inLanguage": "en", "abstract": "On an eight-vertex graph, seven cameras are necessary to distinguish all eleven edges by their active endpoints. The paper determines the minimum order of counterexamples at each maximum degree and studies the gap and the structure of near maximizers.", "creativeWorkStatus": "Preprint"}, {"@type": "ScholarlyArticle", "headline": "Sharp Order Laws and Finite-Defect Stability for Domination versus Small Laplacian Eigenvalues in Trees", "author": {"@type": "Person", "name": "Yufeng Wang", "alternateName": "汪雨锋", "url": "https://yiyuxi123.github.io/", "sameAs": ["https://orcid.org/0009-0001-5120-2046", "https://scholar.google.com/citations?user=SY38ZBUAAAAJ&hl=zh-CN", "https://github.com/yiyuxi123"]}, "url": "https://yiyuxi123.github.io/research/paper-02/", "sameAs": "https://arxiv.org/abs/2608.27602", "datePublished": "2026-08-27", "dateModified": "2026-08-27", "version": "1", "identifier": "https://doi.org/10.48550/arXiv.2608.27602", "inLanguage": "en", "abstract": "How far apart can a tree’s domination number and its count of small Laplacian eigenvalues be? An exact law for every order identifies the first possible strict crossing of 9/7. For subcubic trees the paper also describes structures with fixed defect.", "creativeWorkStatus": "Preprint"}, {"@type": "ScholarlyArticle", "headline": "The density Turán problem for complete bipartite graphs and a counterexample to uniform star decomposition", "author": {"@type": "Person", "name": "Yufeng Wang", "alternateName": "汪雨锋", "url": "https://yiyuxi123.github.io/", "sameAs": ["https://orcid.org/0009-0001-5120-2046", "https://scholar.google.com/citations?user=SY38ZBUAAAAJ&hl=zh-CN", "https://github.com/yiyuxi123"]}, "url": "https://yiyuxi123.github.io/research/paper-03/", "sameAs": "https://arxiv.org/abs/2612.23464", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "version": "1", "identifier": "https://doi.org/10.48550/arXiv.2612.23464", "inLanguage": "en", "abstract": "For complete bipartite graphs the exact density threshold is 1 − 1/(m + n − 1). At the threshold, a strict gain on a single edge forces a transversal. A separate construction disproves the uniform star decomposition conjecture.", "creativeWorkStatus": "Preprint"}, {"@type": "ScholarlyArticle", "headline": "The critical density of transversal cliques and stability of Nagy's construction", "author": {"@type": "Person", "name": "Yufeng Wang", "alternateName": "汪雨锋", "url": "https://yiyuxi123.github.io/", "sameAs": ["https://orcid.org/0009-0001-5120-2046", "https://scholar.google.com/citations?user=SY38ZBUAAAAJ&hl=zh-CN", "https://github.com/yiyuxi123"]}, "url": "https://yiyuxi123.github.io/research/paper-04/", "sameAs": "https://arxiv.org/abs/2612.42754", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "version": "1", "identifier": "https://doi.org/10.48550/arXiv.2612.42754", "inLanguage": "en", "abstract": "The paper gives the first two terms of the critical density asymptotics and proves stability near Nagy’s ordered construction. It reduces exact optimality for every order to the vanishing of a limiting reciprocal gap.", "creativeWorkStatus": "Preprint"}], "@context": "https://schema.org"}</script>
+<link rel="stylesheet" href="research.css"><script defer src="animals.js"></script><script defer src="lab.js"></script>
+</head><body>
+<a href="#main" class="skip">跳到正文</a>
+<header><div class="wrap bar">
+<a class="brand" href="./"><img src="mark.svg" width="43" height="43" alt=""><span>汪雨锋 <small lang="en">Yufeng Wang</small></span></a>
+<nav aria-label="研究导航"><a href="#lab">玩实验</a><a href="#papers">读论文</a><a href="#about">关于我</a></nav>
+<a class="home" href="../">个人主页 ↗</a><button id="theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+</div></header><main class="wrap" id="main">
+<section id="lab"><div class="mast"><h1>图论实验室</h1><span>Graph Theory Lab</span></div>
+<div class="picks" aria-label="选择一个实验"><a class="pick" href="#lab-1"><span>01</span>路口相机</a><a class="pick" href="#lab-2"><span>02</span>山村点灯</a><a class="pick" href="#lab-3"><span>03</span>找搭档</a><a class="pick" href="#lab-4"><span>04</span>朋友三角</a></div>
+<noscript>打开 JavaScript 就能动手玩。也可以直接展开谜底，阅读下方论文。</noscript>
+<article id="lab-1" data-lab="0" class="experiment">
+<div class="story"><div class="label">实验 01　/　识别顶点覆盖</div>
+<h2>关掉两台相机，<br>还分得清<em>每条路</em>吗？</h2><p class="intro">小车只走一条路。路两头的相机开着，就会报出自己的号码。只看报来的号码，你能猜出小车走的是哪条路吗？</p>
+<p class="task"><span aria-hidden="true">☞</span>点两个路口关掉相机，看看哪条路出了问题。</p>
+<div class="controls"><button class="run" data-demo><span aria-hidden="true">▶</span> 演示一次</button><button data-reset>↺　重新来</button></div></div>
+<div class="board"><div class="drawing"></div>
+<div class="report" role="status" aria-live="polite" aria-atomic="true"><b>8 个路口，最少 7 台相机</b><span>一共有 28 种关掉两台的办法。11 种会关掉相邻的两台，它们中间那条路就没人拍。剩下的 17 种呢？关掉的两个路口一定有一个共同的邻居。通往这个邻居的两条路，都会只报出邻居的号码。</span></div></div>
+<div class="unfold"><details><summary>揭开谜底<span>＋</span></summary><h3>8 个路口，最少 7 台相机</h3><p>一共有 28 种关掉两台的办法。11 种会关掉相邻的两台，它们中间那条路就没人拍。剩下的 17 种呢？关掉的两个路口一定有一个共同的邻居。通往这个邻居的两条路，都会只报出邻居的号码。</p><p>只关一台就没问题。每条路要么报出两个端点，要么报出它与关机路口相连的那个端点，都能认出来。旧猜想算出的上限比 7 还小一点，偏偏这张图就要 7 台。这一个例子足以推翻原来的猜想。</p></details>
+<a href="paper-01/" class="toPaper">读这篇论文 ↗</a></div>
+</article><article id="lab-2" data-lab="1" class="experiment">
+<div class="story"><div class="label">实验 02　/　树与图的谱</div>
+<h2>山里的小村庄，<br>最少要点<em>几盏灯</em>？</h2><p class="intro">一盏灯能照亮自己的村子，还能照亮沿一条路直接到达的村子。再远一点，光就照不到了。</p>
+<p class="task"><span aria-hidden="true">☞</span>点村子放灯，再点一次取走。试试只用 5 盏。</p>
+<div class="controls"><button class="run" data-demo><span aria-hidden="true">▶</span> 看一种点法</button><button data-reset>↺　重新来</button></div></div>
+<div class="board"><div class="drawing"></div>
+<div class="report" role="status" aria-live="polite" aria-atomic="true"><b>5 盏灯，4 种慢动作</b><span>看看最外面的四个村子。它们离得很远，没法共用同一盏灯。照亮它们的四盏灯，又都够不到正中间的村子。所以还要第 5 盏。你找到的摆法，可能和演示的不一样。</span></div></div>
+<div class="unfold"><details><summary>揭开谜底<span>＋</span></summary><h3>5 盏灯，4 种慢动作</h3><p>看看最外面的四个村子。它们离得很远，没法共用同一盏灯。照亮它们的四盏灯，又都够不到正中间的村子。所以还要第 5 盏。你找到的摆法，可能和演示的不一样。</p><p>想象把村子换成小球，把路换成弹簧。整张网有几种振动得很慢的方式？按论文的标准，这张图有 4 种，连整张网一起平移也算一种。换个地方点灯，这个数字不会变。我们想知道，这两种数法能差多远。</p></details>
+<a href="paper-02/" class="toPaper">读这篇论文 ↗</a></div>
+</article><article id="lab-3" data-lab="2" class="experiment">
+<div class="story"><div class="label">实验 03　/　密度 Turán 问题</div>
+<h2>都有朋友，<br>就有<em>共同朋友</em>吗？</h2><p class="intro">小兔和小熊要选一位都认识的搭档。小狐狸认识小兔，小猫认识小熊。两边都认识一半的候选人，却选不出一个搭档。</p>
+<p class="task"><span aria-hidden="true">☞</span>点虚线，让两只小动物交朋友。谁能当搭档了？</p>
+<div class="controls"><button class="run" data-demo><span aria-hidden="true">▶</span> 试着加一条线</button><button data-reset>↺　重新来</button></div></div>
+<div class="board"><div class="drawing"></div>
+<div class="report" role="status" aria-live="polite" aria-atomic="true"><b>从一半到多一条线</b><span>小兔和小熊可以各认识一半，刚好错开。如果小兔多认识一位，就一定有人同时认识它们。小熊多认识一位也一样。它们俩自己不需要相互认识。</span></div></div>
+<div class="unfold"><details><summary>揭开谜底<span>＋</span></summary><h3>从一半到多一条线</h3><p>小兔和小熊可以各认识一半，刚好错开。如果小兔多认识一位，就一定有人同时认识它们。小熊多认识一位也一样。它们俩自己不需要相互认识。</p><p>哪怕中间有 100 位候选人，道理也一样。两边各认识 50 位，可以一个都不重复。要是分别认识 51 位和 50 位，合起来有 101 次认识，挤进 100 个名额，就一定有重复。论文把这个问题推广到左右两边有许多组的情形。</p></details>
+<a href="paper-03/" class="toPaper">读这篇论文 ↗</a></div>
+</article><article id="lab-4" data-lab="3" class="experiment">
+<div class="story"><div class="label">实验 04　/　横截团与稳定性</div>
+<h2>每班选一个，<br>能凑成<em>朋友三角</em>吗？</h2><p class="intro">三个班一起去野餐，每班选一位。三位小伙伴得两两认识，少一条线都不行。熊猫是甲班唯一的代表。</p>
+<p class="task"><span aria-hidden="true">☞</span>在乙班和丙班各点一位，再试试补上缺的线。</p>
+<div class="controls"><button class="run" data-demo><span aria-hidden="true">▶</span> 看三角怎么合上</button><button data-reset>↺　重新来</button></div></div>
+<div class="board"><div class="drawing"></div>
+<div class="report" role="status" aria-live="polite" aria-atomic="true"><b>三条线都要在，才围得成三角</b><span>熊猫只认识乙班的小兔和丙班的小熊。可小兔和小熊偏偏不认识！即使别的朋友之间连了很多线，也组不成队。把它俩介绍给对方，三角形就合上了。</span></div></div>
+<div class="unfold"><details><summary>揭开谜底<span>＋</span></summary><h3>三条线都要在，才围得成三角</h3><p>熊猫只认识乙班的小兔和丙班的小熊。可小兔和小熊偏偏不认识！即使别的朋友之间连了很多线，也组不成队。把它俩介绍给对方，三角形就合上了。</p><p>再想象抽签选人，小兔和小熊在各自的班里都更容易被抽中。调整抽签机会，能让每两个班抽到朋友的机会都超过一半，仍然选不出三位互相认识的朋友。班级越来越多时，这样的机会最多能有多大？</p></details>
+<a href="paper-04/" class="toPaper">读这篇论文 ↗</a></div>
+</article></section>
+<section id="papers">
+<div class="heading"><div><p class="label">研究进展　/　PREPRINTS</p><h2>四篇图论预印本</h2></div><a href="papers.bib" class="allbib">下载全部 BibTeX ↓</a></div>
+<p class="byline">Yufeng Wang　·　arXiv [math.CO]　·　按最近修订日期排列</p>
+<article class="paper"><div class="stamp"><small>01　/　识别顶点覆盖</small><time datetime="2026-12-30">2026.12.30 · v4</time></div>
+<div><h3><a href="paper-01/" class="">识别顶点覆盖的极值缺口与加权 Turán 稳定性 ↗</a></h3><p class="et" lang="en"><a href="paper-01/" class="">Extremal gaps for identifying vertex covers and weighted Turán stability</a></p>
+<p>8 个顶点的反例比原猜想的上界多出 1/17。新版还研究了图变大时，最接近极值的图有什么共同结构。</p>
+<div class="links"><a href="https://arxiv.org/abs/2608.19455" class="">arXiv:2608.19455 ↗</a><a href="https://arxiv.org/pdf/2608.19455" class="">PDF ↗</a><a href="paper-01/#citation" class="">BibTeX</a><a href="#lab-1" class="again">玩实验 ↖</a></div></div></article><article class="paper"><div class="stamp"><small>04　/　横截团与稳定性</small><time datetime="2026-12-26">2026.12.26 · v1</time></div>
+<div><h3><a href="paper-04/" class="">横截团的临界密度与 Nagy 构造的稳定性 ↗</a></h3><p class="et" lang="en"><a href="paper-04/" class="">The critical density of transversal cliques and stability of Nagy&#x27;s construction</a></p>
+<p>给出班级数增大时临界密度的两项渐近式，并证明接近极值时的稳定性。Nagy 的构造是否对每个阶数都最优，本文没有给出肯定结论。</p>
+<div class="links"><a href="https://arxiv.org/abs/2612.42754" class="">arXiv:2612.42754 ↗</a><a href="https://arxiv.org/pdf/2612.42754" class="">PDF ↗</a><a href="paper-04/#citation" class="">BibTeX</a><a href="#lab-4" class="again">玩实验 ↖</a></div></div></article><article class="paper"><div class="stamp"><small>03　/　密度 Turán 问题</small><time datetime="2026-12-14">2026.12.14 · v1</time></div>
+<div><h3><a href="paper-03/" class="">完全二部图的密度 Turán 问题与统一星分解反例 ↗</a></h3><p class="et" lang="en"><a href="paper-03/" class="">The density Turán problem for complete bipartite graphs and a counterexample to uniform star decomposition</a></p>
+<p>求出完全二部图的准确临界密度。所有组对都达到门槛后，只要一对严格超过门槛，就一定能选出合适的代表。</p>
+<div class="links"><a href="https://arxiv.org/abs/2612.23464" class="">arXiv:2612.23464 ↗</a><a href="https://arxiv.org/pdf/2612.23464" class="">PDF ↗</a><a href="paper-03/#citation" class="">BibTeX</a><a href="#lab-3" class="again">玩实验 ↖</a></div></div></article><article class="paper"><div class="stamp"><small>02　/　树与图的谱</small><time datetime="2026-08-27">2026.08.27 · v1</time></div>
+<div><h3><a href="paper-02/" class="">树上的支配数与小拉普拉斯特征值 ↗</a></h3><p class="et" lang="en"><a href="paper-02/" class="">Sharp Order Laws and Finite-Defect Stability for Domination versus Small Laplacian Eigenvalues in Trees</a></p>
+<p>对每一种大小的树，论文给出两个计数之间的精确极值。至少有 29 个顶点时，比值才有可能超过 9/7。</p>
+<div class="links"><a href="https://arxiv.org/abs/2608.27602" class="">arXiv:2608.27602 ↗</a><a href="https://arxiv.org/pdf/2608.27602" class="">PDF ↗</a><a href="paper-02/#citation" class="">BibTeX</a><a href="#lab-2" class="again">玩实验 ↖</a></div></div></article>
+<aside class="project"><h3>进行中的研究　·　Green 第 12 题</h3><p>把点换成一组数，规定相连的两个数相加后必须落在指定的集合里。满足全部条件的填法至少有多少种？这个项目整理了部分结果和核验程序，一般情形仍待解决。</p><a href="https://github.com/yiyuxi123/Green12" class="">查看研究记录与代码 ↗</a></aside>
+</section></main><footer id="about"><div class="wrap"><div><small>关于我　/　ABOUT</small><h2>汪雨锋 <span lang="en">Yufeng Wang</span></h2>
+<p>我在佛山教数学，也独立研究图论。把路口画成点，把道路画成线，就能在一张纸上研究整个城市。我关心的是，哪些规律经得起所有画法，哪些会被一张小图推翻。</p>
+<p lang="en">Independent researcher and mathematics educator in Foshan, China. I study extremal and spectral graph theory, with an interest in stability and reproducible computation.</p></div>
+<div class="profiles"><a href="https://scholar.google.com/citations?user=SY38ZBUAAAAJ&amp;hl=zh-CN" class="">Google Scholar ↗</a><a href="https://orcid.org/0009-0001-5120-2046" class="">ORCID ↗</a><a href="https://github.com/yiyuxi123" class="">GitHub ↗</a><a href="mailto:yufeng.wang.research@gmail.com" class="">yufeng.wang.research@gmail.com</a></div></div></footer>
+</body></html>

@@ -1,200 +1,71 @@
 <!doctype html>
-<html lang="zh-CN" data-theme="dark">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Yufeng Wang 关于树上支配数与小拉普拉斯特征值之间的精确阶数定律、等号结构和有限缺陷稳定性的图论预印本。" />
-    <meta name="theme-color" content="#101311" />
-    <meta property="og:title" content="Sharp Order Laws and Finite-Defect Stability for Domination versus Small Laplacian Eigenvalues in Trees — Yufeng Wang" />
-    <meta property="og:description" content="Exact order laws, canonical equality structures, fixed-defect finiteness, and a phase atlas through slack 42." />
-    <meta property="og:type" content="article" />
-    <meta property="og:url" content="https://yiyuxi123.github.io/research/paper-02/" />
-    <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Sharp Order Laws and Finite-Defect Stability — Yufeng Wang" />
-    <meta name="twitter:description" content="Domination versus small Laplacian eigenvalues in trees: exact finite-order laws and finite-defect stability." />
-    <title>Sharp Order Laws and Finite-Defect Stability for Domination versus Small Laplacian Eigenvalues in Trees — Yufeng Wang</title>
-    <link rel="canonical" href="https://yiyuxi123.github.io/research/paper-02/" />
-    <meta name="citation_title" content="Sharp Order Laws and Finite-Defect Stability for Domination versus Small Laplacian Eigenvalues in Trees" />
-    <meta name="citation_author" content="Wang, Yufeng" />
-    <meta name="citation_publication_date" content="2026/08/27" />
-    <meta name="citation_arxiv_id" content="2608.27602" />
-    <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2608.27602" />
-    <meta name="citation_language" content="en" />
-    <link rel="icon" href="../../assets/avatar.jpg" type="image/jpeg" />
-    <link rel="stylesheet" href="../../styles.css" />
-    <link rel="stylesheet" href="../research.css" />
-    <script src="../../script.js" defer></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main">跳到主要内容</a>
-    <div class="ambient ambient-one" aria-hidden="true"></div>
-    <div class="ambient ambient-two" aria-hidden="true"></div>
-
-    <header class="site-header">
-      <a class="brand" href="../../" aria-label="返回 CoatRain 首页">
-        <span class="brand-mark">CR</span>
-        <span>CoatRain</span>
-      </a>
-      <nav class="nav" aria-label="主导航">
-        <a href="../../#work">作品</a>
-        <a href="../" aria-current="page">研究</a>
-        <a href="../../#about">关于</a>
-        <a href="../../#contact">联系</a>
-      </nav>
-      <button class="theme-toggle" type="button" aria-label="切换明暗主题">
-        <span class="theme-icon" aria-hidden="true">◐</span>
-      </button>
-    </header>
-
-    <main id="main" class="research-page paper-page paper-two-page">
-      <nav class="breadcrumb reveal" aria-label="面包屑导航">
-        <a href="../../">Home</a><span>/</span><a href="../">Research</a><span>/</span><b>Paper 02</b>
-      </nav>
-
-      <section class="paper-hero">
-        <div class="paper-hero-copy reveal">
-          <div class="paper-labels">
-            <span>Paper 02</span><span>Graph theory</span><span>Spectral graph theory</span><span>Preprint</span>
-          </div>
-          <p class="paper-state"><i aria-hidden="true"></i> arXiv:2608.27602 · v1 public</p>
-          <h1>Order Laws &amp;<br />Finite-Defect<br />Stability</h1>
-          <p class="paper-hero-intro">
-            <em>Sharp Order Laws and Finite-Defect Stability for Domination versus Small
-            Laplacian Eigenvalues in Trees</em>，Yufeng Wang。论文精确刻画树的支配数与
-            小拉普拉斯特征值数量之间的有限阶差距，并把接近等号的次立方树组织成可解释的有限缺陷结构。
-          </p>
-          <p class="paper-title-zh">树中支配数与小拉普拉斯特征值之间的尖锐阶数定律与有限缺陷稳定性</p>
-        </div>
-        <div class="paper-hero-index reveal reveal-delay" aria-hidden="true">
-          <span>02</span><i>RESEARCH / 2026</i>
-        </div>
-      </section>
-
-      <section class="release-gate reveal" aria-label="内容发布状态">
-        <div class="release-gate-icon" aria-hidden="true">✓</div>
-        <div>
-          <p>PUBLIC RECORD ACTIVE</p>
-          <h2>arXiv v1 与永久复现材料均已公开。</h2>
-          <span>arXiv:2608.27602 [math.CO] · 54 页、10 幅图；辅助材料由 Zenodo DOI 10.5281/zenodo.22131333 永久保存。</span>
-        </div>
-      </section>
-
-      <div class="paper-layout">
-        <aside class="paper-toc reveal" aria-label="页面目录">
-          <p>ON THIS PAGE</p>
-          <a href="#overview">01 · 概览</a>
-          <a href="#main-results">02 · 主要结果</a>
-          <a href="#release-package">03 · 公开入口</a>
-          <a href="#proof-map">04 · 证明地图</a>
-          <a href="#reproducibility">05 · 复现边界</a>
-          <a href="#timeline">06 · 时间线</a>
-        </aside>
-
-        <div class="paper-content">
-          <section class="paper-section reveal" id="overview">
-            <p class="paper-section-number">01 / OVERVIEW · 概览</p>
-            <h2>一条严格的不等式，怎样变成精确的整数结构</h2>
-            <div class="question-list">
-              <article><span>Q1</span><h3>有限阶最坏差距是多少？</h3><p>论文对每个顶点数 n≥2 精确求出 7γ(T)−9μ(T) 的最大值，而不只给出渐近估计。</p></article>
-              <article><span>Q2</span><h3>哪些树接近等号？</h3><p>在次立方树中，等号结构来自具有完美匹配的骨架的规范提升，并能沿精确的收缩与展开规则追踪。</p></article>
-              <article><span>Q3</span><h3>固定缺陷会不会无限失控？</h3><p>不会。移除可重复的普通拼块后，每个固定 slack 层只剩一个有界的带端口缺陷核。</p></article>
-            </div>
-          </section>
-
-          <section class="paper-section reveal" id="main-results">
-            <p class="paper-section-number">02 / MAIN RESULTS · 主要结果</p>
-            <h2>精确阶数律、等号提升与有限缺陷定理</h2>
-            <div class="result-formula" aria-label="精确阶数定律">
-              <div class="formula-header">
-                <small>EXACT ORDER LAW · 精确阶数律</small>
-                <span>n ≥ 2</span>
-              </div>
-              <p class="formula-main"><i>M</i>(n) = &lfloor;(n − 20) / 9&rfloor;</p>
-              <p class="formula-definition"><i>M</i>(n) := max { 7γ(T) − 9μ(T) : |V(T)| = n }</p>
-            </div>
-            <div class="explain-track result-track">
-              <article><b>01</b><div><h3>29 阶是第一个越过 9/7 的位置</h3><p>精确公式立即给出：树的 γ/μ 首次能够超过 9/7 的顶点数是 29。</p></div></article>
-              <article><b>02</b><div><h3>次立方等号结构具有规范来源</h3><p>等号树可由带完美匹配的树骨架规范提升得到；clean contraction 保持核心差值并提供可逆的结构坐标。</p></div></article>
-              <article><b>03</b><div><h3>固定 slack 只允许有限种局部缺陷</h3><p>对每个固定 k，Φ(T)=k 的次立方树由有界带端口缺陷核、兼容的普通拼块森林，以及至多 ⌊k/21⌋ 次 clean expansion 组成。</p></div></article>
-              <article><b>04</b><div><h3>显式相变图谱推进到 Φ=42</h3><p>论文分类到 slack 42，并定位 20、21、40、41、42 五个连续出现的新结构阶段。</p></div></article>
-            </div>
-          </section>
-
-          <section class="paper-section reveal" id="release-package">
-            <p class="paper-section-number">03 / PUBLIC RECORDS · 公开入口</p>
-            <h2>论文、引用标识与永久辅助材料</h2>
-            <div class="release-grid">
-              <article><span class="asset-state waiting">Public v1</span><small>ARXIV RECORD</small><h3>预印本页面</h3><p><a href="https://arxiv.org/abs/2608.27602" target="_blank" rel="noreferrer">arXiv:2608.27602 ↗</a> · <a href="https://arxiv.org/pdf/2608.27602" target="_blank" rel="noreferrer">PDF ↗</a> · <a href="https://arxiv.org/html/2608.27602" target="_blank" rel="noreferrer">HTML ↗</a><br />公开标题、摘要、源码与版本历史的权威入口。</p></article>
-              <article><span class="asset-state review">Citable</span><small>PAPER IDENTIFIER</small><h3>论文引用</h3><p>Cite as <strong>arXiv:2608.27602 [math.CO]</strong>。arXiv 已列出 DataCite DOI 10.48550/arXiv.2608.27602，当前仍在注册中，暂不提供失效链接。</p></article>
-              <article><span class="asset-state waiting">v1.1.0 public</span><small>REPRODUCIBILITY</small><h3>Zenodo 辅助材料</h3><p><a href="https://doi.org/10.5281/zenodo.22131333" target="_blank" rel="noreferrer">DOI 10.5281/zenodo.22131333 ↗</a><br />精确计算代码、有限证书、运行记录和论文—输出绑定。</p></article>
-              <article><span class="asset-state review">Author</span><small>IDENTITY</small><h3>作者记录</h3><p><a href="https://orcid.org/0009-0001-5120-2046" target="_blank" rel="noreferrer">ORCID ↗</a> · <a href="https://scholar.google.com/citations?user=SY38ZBUAAAAJ&amp;hl=zh-CN" target="_blank" rel="noreferrer">Google Scholar ↗</a> · <a href="https://github.com/yiyuxi123" target="_blank" rel="noreferrer">GitHub ↗</a></p></article>
-            </div>
-          </section>
-
-          <section class="paper-section reveal" id="proof-map">
-            <p class="paper-section-number">04 / PROOF MAP · 证明地图</p>
-            <h2>从谱—支配差距到有限缺陷核</h2>
-            <div class="explain-track">
-              <article><b>01</b><div><h3>整数 slack 分解</h3><p>把 Φ(T)=|V(T)|−20−9(7γ(T)−9μ(T)) 分解成非负整数项，由此得到全阶数的精确上界。</p></div></article>
-              <article><b>02</b><div><h3>Clean contraction</h3><p>对干净三边路径的字面收缩保持 γ−μ，并把可重复增长与终端核心分离。</p></div></article>
-              <article><b>03</b><div><h3>匹配骨架与局部紧致性</h3><p>抑制最优 packing 后，深部加权分量转化为近完美匹配树；残余负指数控制直径和阶数。</p></div></article>
-              <article><b>04</b><div><h3>相变图谱</h3><p>有限核定理给出统一结构，显式 atlas 则逐层说明 slack 20—42 中新原子何时出现。</p></div></article>
-            </div>
-            <div class="proof-spine" aria-label="论文的主要逻辑关系">
-              <p><span>非负 slack 分解</span><b>→</b><span>精确阶数律</span><b>→</b><span>29 阶首次越过 9/7</span></p>
-              <p><span>完美匹配骨架</span><b>+</b><span>Clean contraction</span><b>→</b><span>规范等号提升</span></p>
-              <p><span>局部紧致性</span><b>+</b><span>全局压力恒等式</span><b>→</b><span>固定缺陷有限核</span></p>
-              <p><span>符号全阶证明</span><b>+</b><span>有界精确计算</span><b>→</b><span>Φ≤42 显式图谱</span></p>
-            </div>
-          </section>
-
-          <section class="paper-section reveal" id="reproducibility">
-            <p class="paper-section-number">05 / REPRODUCIBILITY · 复现边界</p>
-            <h2>计算负责有限证书，不替代全阶数证明</h2>
-            <p class="reader-note">
-              论文中所有无界结论都由符号证明得到。精确计算只用于已经被理论界定为有限的原子列表、
-              有界普查和独立复核；Zenodo 包把命令、日志、证书、结果与论文中的数值陈述逐项绑定。
-            </p>
-            <div class="evidence-stat-grid">
-              <article><strong>34</strong><span>recorded route commands<br />已记录的复现命令</span></article>
-              <article><strong>43</strong><span>claim-level checks<br />主张级检查</span></article>
-              <article><strong>16</strong><span>manuscript bindings<br />论文—输出绑定</span></article>
-              <article><strong>SHA-256</strong><span>complete manifest<br />完整性清单</span></article>
-            </div>
-            <p class="integrity-links"><a href="https://doi.org/10.5281/zenodo.22131333" target="_blank" rel="noreferrer">打开 Zenodo 永久记录 ↗</a></p>
-          </section>
-
-          <section class="paper-section reveal" id="timeline">
-            <p class="paper-section-number">06 / RELEASE TIMELINE · 时间线</p>
-            <h2>公开记录与后续同行评审</h2>
-            <ol class="release-timeline">
-              <li class="done"><span></span><div><small>27 AUG 2026</small><h3>arXiv v1 提交记录</h3><p>54 页英文预印本进入 arXiv:2608.27602 [math.CO]，公开 PDF、HTML 与 TeX 源码。</p></div></li>
-              <li class="done"><span></span><div><small>28 AUG 2026</small><h3>Zenodo v1.1.0 永久材料</h3><p>复现包以 DOI 10.5281/zenodo.22131333 公开，并与最终论文版本建立哈希绑定。</p></div></li>
-              <li class="done"><span></span><div><small>PUBLIC</small><h3>公开研究记录完成</h3><p>论文、作者身份、可复现证据与引用入口现在可以从本页交叉核验。</p></div></li>
-              <li><span></span><div><small>ONGOING</small><h3>期刊同行评审</h3><p>arXiv 公开是预印本记录，不等同于期刊接收；后续修订将继续保留清晰版本历史。</p></div></li>
-            </ol>
-          </section>
-        </div>
-      </div>
-
-      <section class="paper-contact reveal">
-        <p class="eyebrow light"><span></span> Follow the research record</p>
-        <h2>精确结论、结构解释与复现证据，由两个永久公开入口共同承载。</h2>
-        <div class="social-links">
-          <a class="button button-light" href="https://arxiv.org/abs/2608.27602" target="_blank" rel="noreferrer">arXiv <span>↗</span></a>
-          <a class="button button-social" href="https://doi.org/10.5281/zenodo.22131333" target="_blank" rel="noreferrer">Zenodo <span>↗</span></a>
-          <a class="button button-social" href="https://scholar.google.com/citations?user=SY38ZBUAAAAJ&amp;hl=zh-CN" target="_blank" rel="noreferrer">Google Scholar <span>↗</span></a>
-          <a class="button button-social" href="https://orcid.org/0009-0001-5120-2046" target="_blank" rel="noreferrer">ORCID <span>↗</span></a>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <a class="brand footer-brand" href="../../">
-        <span class="brand-mark">CR</span><span>CoatRain</span>
-      </a>
-      <p>Paper 02 · arXiv:2608.27602</p>
-      <div class="footer-links"><a href="../">Research ↗</a><a href="../../">首页 ↗</a></div>
-    </footer>
-  </body>
-</html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sharp Order Laws and Finite-Defect Stability for Domination versus Small Laplacian Eigenvalues in Trees · Yufeng Wang</title>
+<meta name="description" content="对每一种大小的树，论文给出两个计数之间的精确极值。至少有 29 个顶点时，比值才有可能超过 9/7。">
+<meta name="author" content="Yufeng Wang">
+<meta name="theme-color" content="#fbf9ef">
+<link rel="canonical" href="https://yiyuxi123.github.io/research/paper-02/">
+<link rel="icon" href="../mark.svg" type="image/svg+xml">
+<link rel="me" href="https://orcid.org/0009-0001-5120-2046"><link rel="me" href="https://scholar.google.com/citations?user=SY38ZBUAAAAJ&amp;hl=zh-CN">
+<meta property="og:title" content="Sharp Order Laws and Finite-Defect Stability for Domination versus Small Laplacian Eigenvalues in Trees · Yufeng Wang"><meta property="og:url" content="https://yiyuxi123.github.io/research/paper-02/">
+<meta property="og:type" content="article">
+<meta property="og:description" content="对每一种大小的树，论文给出两个计数之间的精确极值。至少有 29 个顶点时，比值才有可能超过 9/7。">
+<meta property="og:image" content="https://yiyuxi123.github.io/research/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="citation_title" content="Sharp Order Laws and Finite-Defect Stability for Domination versus Small Laplacian Eigenvalues in Trees">
+<meta name="citation_author" content="Wang, Yufeng">
+<meta name="citation_publication_date" content="2026/08/27">
+<meta name="citation_online_date" content="2026/08/27">
+<meta name="citation_arxiv_id" content="2608.27602">
+<meta name="citation_pdf_url" content="https://arxiv.org/pdf/2608.27602">
+<meta name="citation_language" content="en">
+<meta name="citation_doi" content="10.48550/arXiv.2608.27602">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2608.27602">
+<script type="application/ld+json">{"@type": "ScholarlyArticle", "headline": "Sharp Order Laws and Finite-Defect Stability for Domination versus Small Laplacian Eigenvalues in Trees", "author": {"@type": "Person", "name": "Yufeng Wang", "alternateName": "汪雨锋", "url": "https://yiyuxi123.github.io/", "sameAs": ["https://orcid.org/0009-0001-5120-2046", "https://scholar.google.com/citations?user=SY38ZBUAAAAJ&hl=zh-CN", "https://github.com/yiyuxi123"]}, "url": "https://yiyuxi123.github.io/research/paper-02/", "sameAs": "https://arxiv.org/abs/2608.27602", "datePublished": "2026-08-27", "dateModified": "2026-08-27", "version": "1", "identifier": "https://doi.org/10.48550/arXiv.2608.27602", "inLanguage": "en", "abstract": "How far apart can a tree’s domination number and its count of small Laplacian eigenvalues be? An exact law for every order identifies the first possible strict crossing of 9/7. For subcubic trees the paper also describes structures with fixed defect.", "creativeWorkStatus": "Preprint", "@context": "https://schema.org"}</script>
+<link rel="stylesheet" href="../research.css"><script defer src="../animals.js"></script><script defer src="../lab.js"></script><script defer src="../modes.js"></script>
+</head><body>
+<a href="#main" class="skip">跳到正文</a>
+<header><div class="wrap bar">
+<a class="brand" href="../"><img src="../mark.svg" width="43" height="43" alt=""><span>汪雨锋 <small lang="en">Yufeng Wang</small></span></a>
+<nav aria-label="研究导航"><a href="../#lab">玩实验</a><a href="../#papers">读论文</a><a href="#about">关于我</a></nav>
+<a class="home" href="../../">个人主页 ↗</a><button id="theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+</div></header><main class="wrap detail" id="main">
+<div class="crumb"><a href="../#papers" class="">← 全部论文</a>　 /　 PAPER 02　 /　 <b>arXiv:2608.27602v1</b></div>
+<div id="overview"><h1>树上的支配数与小拉普拉斯特征值</h1><p class="original" lang="en">Sharp Order Laws and Finite-Defect Stability for Domination versus Small Laplacian Eigenvalues in Trees</p>
+<p class="credits">Yufeng Wang　·　预印本　·　54 页　·　2026-08-27　·　v1</p>
+<div class="links"><a href="https://arxiv.org/abs/2608.27602" class="">arXiv ↗</a><a href="https://arxiv.org/pdf/2608.27602v1" class="">PDF ↗</a><a href="https://arxiv.org/html/2608.27602v1" class="">HTML ↗</a><a href="#citation" class="">引用</a><a href="#main-results" class="">主要结果 ↓</a></div></div>
+<section id="lab"><article id="lab-2" data-lab="1" class="experiment">
+<div class="story"><div class="label">实验 02　/　树与图的谱</div>
+<h2>山里的小村庄，<br>最少要点<em>几盏灯</em>？</h2><p class="intro">一盏灯能照亮自己的村子，还能照亮沿一条路直接到达的村子。再远一点，光就照不到了。</p>
+<p class="task"><span aria-hidden="true">☞</span>点村子放灯，再点一次取走。试试只用 5 盏。</p>
+<div class="controls"><button class="run" data-demo><span aria-hidden="true">▶</span> 看一种点法</button><button data-reset>↺　重新来</button></div></div>
+<div class="board"><div class="drawing"></div>
+<div class="report" role="status" aria-live="polite" aria-atomic="true"><b>5 盏灯，4 种慢动作</b><span>看看最外面的四个村子。它们离得很远，没法共用同一盏灯。照亮它们的四盏灯，又都够不到正中间的村子。所以还要第 5 盏。你找到的摆法，可能和演示的不一样。</span></div></div>
+<div class="unfold"><a href="#explain" class="">揭开谜底 ↓</a>
+<a href="#main-results" class="toPaper">看数学结论 ↓</a></div>
+</article></section>
+<div class="reading">
+<section id="explain"><p class="label">图里的发现</p><h2>5 盏灯，4 种慢动作</h2><p>看看最外面的四个村子。它们离得很远，没法共用同一盏灯。照亮它们的四盏灯，又都够不到正中间的村子。所以还要第 5 盏。你找到的摆法，可能和演示的不一样。</p><p>想象把村子换成小球，把路换成弹簧。整张网有几种振动得很慢的方式？按论文的标准，这张图有 4 种，连整张网一起平移也算一种。换个地方点灯，这个数字不会变。我们想知道，这两种数法能差多远。</p>
+<div id="modes"></div></section>
+<section id="main-results"><p class="label">论文里的数学　/　MAIN RESULTS</p><h2>树与图的谱</h2>
+<p lang="en">How far apart can a tree’s domination number and its count of small Laplacian eigenvalues be? An exact law for every order identifies the first possible strict crossing of 9/7. For subcubic trees the paper also describes structures with fixed defect.</p><div class="formula">max (7γ − 9μ) = ⌊(n − 20)/9⌋</div><p>最大值取遍所有 n 个顶点的树，n ≥ 2。γ 是最小支配集的大小，μ 按重数统计拉普拉斯矩阵在 [0, 1) 内的特征值。图中的 11 点树 W(K₂) 有 γ = 5、μ = 4，故 7γ − 9μ = −1，恰好达到上界。</p><p id="proof-map">当 n 从 28 增至 29 时，上式右边第一次从 0 变成 1。因此 29 是 γ/μ 能超过 9/7 的最小阶。对最大度至多 3 的树，论文刻画了等号结构，并证明固定缺陷下，去掉可重复拼块后，剩余核心的大小有界。</p></section>
+<section id="timeline"><h2>版本与进展</h2><p>v1 给出至缺陷参数 Φ = 42 的显式分类。一般性结论依赖符号证明，计算用于有限清单与核验。</p>
+<p>首次提交 2026-08-27　·　当前版本 2608.27602v1</p><div id="release-package" class="links"><a href="https://arxiv.org/abs/2608.27602" class="">版本记录 ↗</a><a href="https://arxiv.org/src/2608.27602v1" class="">TeX 源码 ↗</a><a href="https://doi.org/10.48550/arXiv.2608.27602" class="">DOI ↗</a></div></section>
+<section id="reproducibility"><h2>复现材料</h2><p>Zenodo 的两个版本属于同一套辅助材料。论文链接的是 v1.0.0，后续归档为 v1.1.0。复核时请记录所用的版本。</p><div class="links"><a href="https://doi.org/10.5281/zenodo.22131333">Zenodo v1.1.0 ↗</a><a href="https://doi.org/10.5281/zenodo.22119899">Zenodo v1.0.0 ↗</a></div></section><section id="citation"><h2>引用这篇预印本</h2>
+<p lang="en">Wang, Y. (2026). <i>Sharp Order Laws and Finite-Defect Stability for Domination versus Small Laplacian Eigenvalues in Trees</i>. arXiv:2608.27602v1 [math.CO].</p><div class="links"><button data-copy>复制 BibTeX</button><a href="citation.bib" class="">下载 .bib ↓</a><span role="status" id="copied"></span></div>
+<pre>@misc{Wang260827602,
+  author        = {Wang, Yufeng},
+  title         = {{Sharp Order Laws and Finite-Defect Stability for Domination versus Small Laplacian Eigenvalues in Trees}},
+  year          = {2026},
+  eprint        = {2608.27602},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.CO},
+  doi           = {10.48550/arXiv.2608.27602},
+  url           = {https://arxiv.org/abs/2608.27602}
+}</pre></section>
+<div class="next"><a href="../#papers" class="">← 全部论文</a><a href="../paper-03/" class="">接着玩 · 找搭档 →</a></div></div></main><footer id="about"><div class="wrap"><div><small>关于我　/　ABOUT</small><h2>汪雨锋 <span lang="en">Yufeng Wang</span></h2>
+<p>我在佛山教数学，也独立研究图论。把路口画成点，把道路画成线，就能在一张纸上研究整个城市。我关心的是，哪些规律经得起所有画法，哪些会被一张小图推翻。</p>
+<p lang="en">Independent researcher and mathematics educator in Foshan, China. I study extremal and spectral graph theory, with an interest in stability and reproducible computation.</p></div>
+<div class="profiles"><a href="https://scholar.google.com/citations?user=SY38ZBUAAAAJ&amp;hl=zh-CN" class="">Google Scholar ↗</a><a href="https://orcid.org/0009-0001-5120-2046" class="">ORCID ↗</a><a href="https://github.com/yiyuxi123" class="">GitHub ↗</a><a href="mailto:yufeng.wang.research@gmail.com" class="">yufeng.wang.research@gmail.com</a></div></div></footer>
+</body></html>

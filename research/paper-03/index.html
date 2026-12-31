@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The density Turán problem for complete bipartite graphs and a counterexample to uniform star decomposition · Yufeng Wang</title>
+<meta name="description" content="求出完全二部图的准确临界密度。所有组对都达到门槛后，只要一对严格超过门槛，就一定能选出合适的代表。">
+<meta name="author" content="Yufeng Wang">
+<meta name="theme-color" content="#fbf9ef">
+<link rel="canonical" href="https://yiyuxi123.github.io/research/paper-03/">
+<link rel="icon" href="../mark.svg" type="image/svg+xml">
+<link rel="me" href="https://orcid.org/0009-0001-5120-2046"><link rel="me" href="https://scholar.google.com/citations?user=SY38ZBUAAAAJ&amp;hl=zh-CN">
+<meta property="og:title" content="The density Turán problem for complete bipartite graphs and a counterexample to uniform star decomposition · Yufeng Wang"><meta property="og:url" content="https://yiyuxi123.github.io/research/paper-03/">
+<meta property="og:type" content="article">
+<meta property="og:description" content="求出完全二部图的准确临界密度。所有组对都达到门槛后，只要一对严格超过门槛，就一定能选出合适的代表。">
+<meta property="og:image" content="https://yiyuxi123.github.io/research/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="citation_title" content="The density Turán problem for complete bipartite graphs and a counterexample to uniform star decomposition">
+<meta name="citation_author" content="Wang, Yufeng">
+<meta name="citation_publication_date" content="2026/12/14">
+<meta name="citation_online_date" content="2026/12/14">
+<meta name="citation_arxiv_id" content="2612.23464">
+<meta name="citation_pdf_url" content="https://arxiv.org/pdf/2612.23464">
+<meta name="citation_language" content="en">
+<meta name="citation_doi" content="10.48550/arXiv.2612.23464">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2612.23464">
+<script type="application/ld+json">{"@type": "ScholarlyArticle", "headline": "The density Turán problem for complete bipartite graphs and a counterexample to uniform star decomposition", "author": {"@type": "Person", "name": "Yufeng Wang", "alternateName": "汪雨锋", "url": "https://yiyuxi123.github.io/", "sameAs": ["https://orcid.org/0009-0001-5120-2046", "https://scholar.google.com/citations?user=SY38ZBUAAAAJ&hl=zh-CN", "https://github.com/yiyuxi123"]}, "url": "https://yiyuxi123.github.io/research/paper-03/", "sameAs": "https://arxiv.org/abs/2612.23464", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "version": "1", "identifier": "https://doi.org/10.48550/arXiv.2612.23464", "inLanguage": "en", "abstract": "For complete bipartite graphs the exact density threshold is 1 − 1/(m + n − 1). At the threshold, a strict gain on a single edge forces a transversal. A separate construction disproves the uniform star decomposition conjecture.", "creativeWorkStatus": "Preprint", "@context": "https://schema.org"}</script>
+<link rel="stylesheet" href="../research.css"><script defer src="../animals.js"></script><script defer src="../lab.js"></script>
+</head><body>
+<a href="#main" class="skip">跳到正文</a>
+<header><div class="wrap bar">
+<a class="brand" href="../"><img src="../mark.svg" width="43" height="43" alt=""><span>汪雨锋 <small lang="en">Yufeng Wang</small></span></a>
+<nav aria-label="研究导航"><a href="../#lab">玩实验</a><a href="../#papers">读论文</a><a href="#about">关于我</a></nav>
+<a class="home" href="../../">个人主页 ↗</a><button id="theme" aria-label="切换明暗主题" title="切换明暗主题">◐</button>
+</div></header><main class="wrap detail" id="main">
+<div class="crumb"><a href="../#papers" class="">← 全部论文</a>　 /　 PAPER 03　 /　 <b>arXiv:2612.23464v1</b></div>
+<div id="overview"><h1>完全二部图的密度 Turán 问题与统一星分解反例</h1><p class="original" lang="en">The density Turán problem for complete bipartite graphs and a counterexample to uniform star decomposition</p>
+<p class="credits">Yufeng Wang　·　预印本　·　15 页　·　2026-12-14　·　v1</p>
+<div class="links"><a href="https://arxiv.org/abs/2612.23464" class="">arXiv ↗</a><a href="https://arxiv.org/pdf/2612.23464v1" class="">PDF ↗</a><a href="https://arxiv.org/html/2612.23464v1" class="">HTML ↗</a><a href="#citation" class="">引用</a><a href="#main-results" class="">主要结果 ↓</a></div></div>
+<section id="lab"><article id="lab-3" data-lab="2" class="experiment">
+<div class="story"><div class="label">实验 03　/　密度 Turán 问题</div>
+<h2>都有朋友，<br>就有<em>共同朋友</em>吗？</h2><p class="intro">小兔和小熊要选一位都认识的搭档。小狐狸认识小兔，小猫认识小熊。两边都认识一半的候选人，却选不出一个搭档。</p>
+<p class="task"><span aria-hidden="true">☞</span>点虚线，让两只小动物交朋友。谁能当搭档了？</p>
+<div class="controls"><button class="run" data-demo><span aria-hidden="true">▶</span> 试着加一条线</button><button data-reset>↺　重新来</button></div></div>
+<div class="board"><div class="drawing"></div>
+<div class="report" role="status" aria-live="polite" aria-atomic="true"><b>从一半到多一条线</b><span>小兔和小熊可以各认识一半，刚好错开。如果小兔多认识一位，就一定有人同时认识它们。小熊多认识一位也一样。它们俩自己不需要相互认识。</span></div></div>
+<div class="unfold"><a href="#explain" class="">揭开谜底 ↓</a>
+<a href="#main-results" class="toPaper">看数学结论 ↓</a></div>
+</article></section>
+<div class="reading">
+<section id="explain"><p class="label">图里的发现</p><h2>从一半到多一条线</h2><p>小兔和小熊可以各认识一半，刚好错开。如果小兔多认识一位，就一定有人同时认识它们。小熊多认识一位也一样。它们俩自己不需要相互认识。</p><p>哪怕中间有 100 位候选人，道理也一样。两边各认识 50 位，可以一个都不重复。要是分别认识 51 位和 50 位，合起来有 101 次认识，挤进 100 个名额，就一定有重复。论文把这个问题推广到左右两边有许多组的情形。</p>
+</section>
+<section id="main-results"><p class="label">论文里的数学　/　MAIN RESULTS</p><h2>密度 Turán 问题</h2>
+<p lang="en">For complete bipartite graphs the exact density threshold is 1 − 1/(m + n − 1). At the threshold, a strict gain on a single edge forces a transversal. A separate construction disproves the uniform star decomposition conjecture.</p><div class="formula">d₍crit₎(Kₘ,ₙ) = 1 − 1/(m + n − 1)</div><p>把完全二部图的每个顶点换成一组候选人，每组按给定概率独立选一人。每条边的密度是两端代表相容的概率。要选到一组代表，让原图要求的所有边同时相容。实验对应 K₁,₂，中间一组的两位候选人等可能，另外两组各有一人。</p><p id="proof-map">一般情形通过非负向量的选择定理证明。另一项结果考虑共用一个顶点的若干个环，在其余顶点接上叶子。计算临界密度后，可构造围长任意大的二部反例，否定统一星分解猜想。</p></section>
+<section id="timeline"><h2>版本与进展</h2><p>v1 证明了完全二部图的临界密度公式，给出另一项猜想的反例。找搭档只演示第一个结论的最小非平凡例子。</p>
+<p>首次提交 2026-12-14　·　当前版本 2612.23464v1</p><div id="release-package" class="links"><a href="https://arxiv.org/abs/2612.23464" class="">版本记录 ↗</a><a href="https://arxiv.org/src/2612.23464v1" class="">TeX 源码 ↗</a><a href="https://doi.org/10.48550/arXiv.2612.23464" class="">DOI ↗</a></div></section>
+<section id="citation"><h2>引用这篇预印本</h2>
+<p lang="en">Wang, Y. (2026). <i>The density Turán problem for complete bipartite graphs and a counterexample to uniform star decomposition</i>. arXiv:2612.23464v1 [math.CO].</p><div class="links"><button data-copy>复制 BibTeX</button><a href="citation.bib" class="">下载 .bib ↓</a><span role="status" id="copied"></span></div>
+<pre>@misc{Wang261223464,
+  author        = {Wang, Yufeng},
+  title         = {{The density Turán problem for complete bipartite graphs and a counterexample to uniform star decomposition}},
+  year          = {2026},
+  eprint        = {2612.23464},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.CO},
+  doi           = {10.48550/arXiv.2612.23464},
+  url           = {https://arxiv.org/abs/2612.23464}
+}</pre></section>
+<div class="next"><a href="../#papers" class="">← 全部论文</a><a href="../paper-04/" class="">接着玩 · 朋友三角 →</a></div></div></main><footer id="about"><div class="wrap"><div><small>关于我　/　ABOUT</small><h2>汪雨锋 <span lang="en">Yufeng Wang</span></h2>
+<p>我在佛山教数学，也独立研究图论。把路口画成点，把道路画成线，就能在一张纸上研究整个城市。我关心的是，哪些规律经得起所有画法，哪些会被一张小图推翻。</p>
+<p lang="en">Independent researcher and mathematics educator in Foshan, China. I study extremal and spectral graph theory, with an interest in stability and reproducible computation.</p></div>
+<div class="profiles"><a href="https://scholar.google.com/citations?user=SY38ZBUAAAAJ&amp;hl=zh-CN" class="">Google Scholar ↗</a><a href="https://orcid.org/0009-0001-5120-2046" class="">ORCID ↗</a><a href="https://github.com/yiyuxi123" class="">GitHub ↗</a><a href="mailto:yufeng.wang.research@gmail.com" class="">yufeng.wang.research@gmail.com</a></div></div></footer>
+</body></html>
